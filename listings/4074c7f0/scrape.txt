@@ -1,0 +1,144 @@
+Source URL: https://www.adzuna.com/details/5463284243?se=UMs7nP6x8BG5aKRgF_MILA&utm_medium=api&utm_source=06b80e21&v=83FF1E84DC76DD21F28DD0660CABF02ECE094A18
+Scraped at: 2025-10-25 17:05:00
+Content Length: 10003 characters
+================================================================================
+
+Database Reliability Engineer (DBRE) ❮ back to last search Autodesk Portland, Oregon, 97240 $161,768 per year -
+estimated ? NEW
+
+=== APPLY ===
+
+for this job **Job Requisition ID #** 25WD89963 **Position Overview** Autodesk is seeking a skilled and pragmatic
+Database Reliability Engineer (DBRE) to join our Platform Services and Emerging Technologies team. This role is ideal
+for someone who thrives at the intersection of database administration and site reliability engineering, with a strong
+focus on MySQL and PostgreSQL operational excellence. You will be responsible for ensuring the reliability, performance,
+scalability, and security of our cloud-based database infrastructure, while also contributing to broader SRE practices
+such as observability, automation, and deployment. You will support critical systems that power Autodesk's platform
+services across AWS and Azure. **
+
+=== RESPONSIBILITIES ===
+
+** + Own and operate MySQL and PostgreSQL databases (both self-managed and cloud-managed), including schema design,
+query tuning, replication, backups, upgrades, and failover strategies + Monitor and optimize database performance,
+availability, and capacity + Automate database and infrastructure operations using tools such as Terraform, Ansible, or
+custom scripts + Participate in on-call rotations and lead incident response related to database and platform issues +
+Implement security best practices, including encryption, access controls, and audit logging + Collaborate with
+developers and platform engineers to support data-heavy applications and ensure reliable deployments + Contribute to
+reliability engineering efforts across CI/CD, monitoring, and infrastructure as code **Minimum
+
+=== QUALIFICATIONS ===
+
+** + Bachelor's degree in Computer Science, Engineering, or equivalent practical experience + Experience managing MySQL
+and/or PostgreSQL in production environments + Hands-on experience with AWS RDS, Aurora, or Azure Database for
+MySQL/PostgreSQL + Deep knowledge of replication, backup/restore strategies, and disaster recovery planning + Strong SQL
+optimization and performance tuning skills + Familiarity with site reliability engineering principles including SLIs,
+SLOs, and automation + Proficient in scripting and automation using languages such as Python, Bash, or PowerShell to
+enhance observability capabilities and automate operational tasks **Preferred
+
+=== QUALIFICATIONS ===
+
+** + Experience with Terraform, CloudFormation, or other IaC tools + Familiarity with container orchestration (e.g.,
+ECS, EKS, AKS) + Experience with observability tools like Prometheus, Grafana, CloudWatch, or ELK Stack + Exposure to
+CI/CD tooling and practices + Relevant certifications such as AWS Certified Database - Specialty or SRE training **The
+Ideal Candidate** + Brings deep expertise in managing and optimizing databases and understands the operational needs of
+modern platforms + Thrives in cross-functional collaboration and enjoys balancing data reliability with platform
+scalability + Enjoys automating infrastructure and solving reliability challenges across systems **Learn More** **About
+Autodesk** Welcome to Autodesk! Amazing things are created every day with our software - from the greenest buildings and
+cleanest cars to the smartest factories and biggest hit movies. We help innovators turn their ideas into reality,
+transforming not only how things are made, but what can be made. We take great pride in our culture here at Autodesk -
+it's at the core of everything we do. Our culture guides the way we work and treat each other, informs how we connect
+with customers and partners, and defines how we show up in the world. When you're an Autodesker, you can do meaningful
+work that helps build a better world designed and made for all. Ready to shape the world and your future? Join us! **
+
+=== BENEFITS ===
+
+** From health and financial
+
+=== BENEFITS ===
+
+to time away and everyday wellness, we give Autodeskers the best, so they can do their best work. Learn more about our
+
+=== BENEFITS ===
+
+in the U.S. by visiting https://
+
+=== BENEFITS ===
+
+.autodesk.com/ **Salary transparency** Salary is one part of Autodesk's competitive compensation package. For U.S.-based
+roles, we expect a starting base salary between $130,900 and $211,750. Offers are based on the candidate's experience
+and geographic location, and may exceed this range. In addition to base salaries, our compensation package may include
+annual cash bonuses, commissions for sales roles, stock grants, and a comprehensive
+
+=== BENEFITS ===
+
+package. **Equal Employment Opportunity** At Autodesk, we're building a diverse workplace and an inclusive culture to
+give more people the chance to imagine, design, and make a better world. Autodesk is proud to be an equal opportunity
+employer and considers all qualified applicants for employment without regard to race, color, religion, age, sex, sexual
+orientation, gender, gender identity, national origin, disability, veteran status or any other legally protected
+characteristic. We also consider for employment all qualified applicants regardless of criminal histories, consistent
+with applicable law. **Diversity & Belonging** We take pride in cultivating a culture of belonging where everyone can
+thrive. Learn more here: https://www.autodesk.com/company/diversity-and-belonging **Are you an existing contractor or
+consultant with Autodesk?** Please search for open jobs and
+
+=== APPLY ===
+
+internally (not on this external site).
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Software Engineer - Databases $122,000 - $153,000 New Relic Portland,
+Oregon Sr Database Software Engineer ESTIMATED: $124,308 per year ? Laika Hillsboro, Oregon Foundry Automation Database
+Engineer ESTIMATED: $200,922 per year ? Intel Hillsboro, Oregon, 97124 Senior Reliability Engineer ESTIMATED: $147,343
+per year ? Sanctuary Cognitive Systems Corporation Vancouver, Washington , 98660 Site Reliability Engineer ESTIMATED:
+$110,458 per year ? Genoa Employment Solutions Beaverton, Oregon Popular searches Reliability engineer Portland, OR Back
+to last search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert,
+you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job Autodesk Portland, Oregon, 97240 $161,768 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job **Job Requisition ID #** 25WD89963 **Position Overview** Autodesk is seeking a skilled and pragmatic
+Database Reliability Engineer (DBRE) to join our Platform Services and Emerging Technologies team. This role is ideal
+for someone who thrives at the intersection of database administration and site reliability engineering, with a strong
+focus on MySQL and PostgreSQL operational excellence. You will be responsible for ensuring the reliability, performance,
+scalability, and security of our cloud-based database infrastructure, while also contributing to broader SRE practices
+such as observability, automation, and deployment. You will support critical systems that power Autodesk's platform
+services across AWS and Azure. **
+
+=== RESPONSIBILITIES ===
+
+** + Own and operate MySQL and PostgreSQL databases (both self-managed and cloud-managed), including schema design,
+query tuning, replication, backups, upgrades, and failover strategies + Monitor and optimize database performance,
+availability, and capacity + Automate database and infrastructure operations using tools such as Terraform, Ansible, or
+custom scripts + Participate in on-call rotations and lead incident response related to database and platform issues +
+Implement security best practices, including encryption, access controls, and audit logging + Collaborate with
+developers and platform engineers to support data-heavy applications and ensure reliable deployments + Contribute to
+reliability engineering efforts across CI/CD, monitoring, and infrastructure as code **Minimum
+
+=== QUALIFICATIONS ===
+
+** + Bachelor's degree in Computer Science, Engineering, or equivalent practical experience + Experience managing MySQL
+and/or PostgreSQL in production environments + Hands-on experience with AWS RDS, Aurora, or Azure Database for
+MySQL/PostgreSQL + Deep knowledge of replication, backup/restore strategies, and disaster recovery planning + Strong SQL
+optimization and performance tuning skills + Familiarity with site reliability engineering principles including SLIs,
+SLOs, and automation + Proficient in scripting and automation using languages such as Python, Bash, or PowerShell to
+enhance observability capabilities and automate operational tasks **Preferred
+
+=== QUALIFICATIONS ===
+
+** + Experience with Terraform, CloudFormation, or other IaC tools + Familiarity with container orchestration (e.g.,
+ECS, EKS, AKS) + Experience with observability tools like Prometheus, Grafana, CloudWatch, or ELK Stack + Exposure to
+CI/CD tooling and practices + Relevant certifications such as AWS Certified Database - Specialty or SRE training **The
+Ideal Candidate** + Brings deep expertise in managing and optimizing databases and understands the operational needs of
+modern platforms + Thrives in cross-functional collaboration and enjoys balancing data reliability with platform
+scalability + Enjoys automating infrastructure and solving reliability challenges across systems **Learn More** **About
+Autodesk** Welcome to Autodesk! Amazing things are created every day with our software - from the greenest buildings and
+cleanest cars to the smartest factories and biggest hit movies. We help innovators turn their ideas into reality,
+transforming not only how things are made, but what can be made. We take great pride in our culture here at Autodesk -
+it's at the core of everything we do. Our culture guides the way we work and treat each other, informs how we connect
+with customers and partners, and defines how we show up in the world. When yo...

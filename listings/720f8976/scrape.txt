@@ -1,0 +1,145 @@
+Source URL: https://www.adzuna.com/details/5463913565?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-25 16:10:58
+Content Length: 10003 characters
+================================================================================
+
+Senior Software Engineer ❮ back to last search Vanderhouwen Beaverton, Oregon $140,218 per year - estimated ? EASY
+
+=== APPLY ===
+
+NEW
+
+=== APPLY ===
+
+for this job Job ID: 70658 Senior Software Engineer – FinOps Our client is seeking a highly skilled Senior Software
+Engineer to join their Cloud FinOps team, responsible for developing tools and automation that enhance visibility into
+cloud usage and costs. This role blends software engineering with financial operations analytics, driving optimization
+and efficiency across multi-cloud environments. The ideal candidate is proactive, detail-oriented, and thrives in
+collaborative, fast-paced settings where precision and innovation intersect. This role is fully onsite in Beaverton,
+Oregon. Senior Software Engineer
+
+=== RESPONSIBILITIES ===
+
+Design, develop, and maintain automation and backend processes to transform and visualize large-scale cloud billing data
+across multiple cloud platforms. Integrate data from APIs, build reporting pipelines, and enable actionable insights for
+internal stakeholders. Collaborate closely with analysts, architects, finance teams, and other engineers to enhance and
+evolve internal FinOps reporting tools. Implement CI/CD practices (e.g., Jenkins, CircleCI) to support continuous
+deployment and development workflows.
+
+=== APPLY ===
+
+coding best practices and conduct peer reviews to ensure quality, security, and maintainability of all deliverables.
+Contribute to backlog prioritization and sprint planning sessions by identifying impactful feature opportunities and
+process improvements. Participate in Agile ceremonies and provide feedback on development standards and engineering
+practices. Develop and maintain documentation for systems, APIs, and automation scripts. Support the continuous
+evolution of cloud cost management practices through technical innovation and data-driven recommendations. Senior
+Software Engineer
+
+=== QUALIFICATIONS ===
+
+8+ years of professional experience in software engineering, data engineering, or DevOps-related roles. Advanced
+proficiency in Python and SQL, including experience with large-scale data manipulation and transformation. Demonstrated
+experience integrating with and developing RESTful or GraphQL APIs. Strong understanding of CI/CD pipelines and
+infrastructure-as-code principles (e.g., Terraform, CloudFormation). Experience working with cloud platforms such as
+AWS, Azure, or GCP; Azure experience is highly desirable. Familiarity with NoSQL databases, serverless data processing,
+and modern data structures. Solid grasp of software engineering fundamentals, version control (e.g., GitHub), and Agile
+development frameworks. Proven ability to communicate effectively with senior leadership and cross-functional teams.
+Self-starter with the ability to prioritize and deliver results with minimal supervision. Strong analytical mindset and
+passion for driving automation, process improvement, and efficiency. Compensation: Up to $68.67/hr. (DOE) VanderHouwen
+Contractors Enjoy Exceptional Benefit Perks! As an eligible contract employee with VanderHouwen, you'll have access to a
+full suite of
+
+=== BENEFITS ===
+
+designed with your well-being in mind. Our comprehensive package includes medical, dental, vision, life insurance,
+short- and long-term disability, and a matching 401(k) to help secure your future. Meet VanderHouwen What kind of
+recruiter do you see yourself working with? One who prioritizes your best interest, no matter what? VanderHouwen does,
+and we're in it for the long game! Our recruiters focus on YOU, building meaningful, long-term relationships while
+developing a deep understanding of companies' staffing needs and workplace cultures. This approach helps us find an
+ideal job match that aligns with your unique career aspirations and goals. VanderHouwen is an award-winning, Women &
+Diversity-Owned, WBENC certified professional staffing firm. Founded in 1987, VanderHouwen places experienced
+professionals across the nation! Our recruitment teams specialize in either Technology and IT, Engineering, Human
+Resources, or Accounting and Finance career markets. Partner with us to land your next exciting career! VanderHouwen is
+an Equal Opportunity Employer and participates in E-Verify. VanderHouwen does not discriminate based on race, color,
+religion, sex, national origin, age, disability, or any other characteristic protected by applicable local, state, or
+federal civil rights laws.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Senior Software Engineer ESTIMATED: $135,854 per year ? Genoa
+Employment Solutions Beaverton, Oregon Senior Software Engineer ESTIMATED: $118,222 per year ? Rapta Portland, Oregon,
+97224 Senior Software Engineer ESTIMATED: $114,861 per year ? Rapta, Inc Portland, Oregon Senior Software Engineer
+ESTIMATED: $141,910 per year ? Genoa Employment Solutions Beaverton, Oregon Senior Software Engineer $80 per hour
+Paradigm Information Services, Inc. Portland, Oregon, 97223 Popular searches Senior software engineer Beaverton, OR Back
+to last search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert,
+you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job Vanderhouwen Beaverton, Oregon $140,218 per year - estimated ? EASY
+
+=== APPLY ===
+
+NEW
+
+=== APPLY ===
+
+for this job Job ID: 70658 Senior Software Engineer – FinOps Our client is seeking a highly skilled Senior Software
+Engineer to join their Cloud FinOps team, responsible for developing tools and automation that enhance visibility into
+cloud usage and costs. This role blends software engineering with financial operations analytics, driving optimization
+and efficiency across multi-cloud environments. The ideal candidate is proactive, detail-oriented, and thrives in
+collaborative, fast-paced settings where precision and innovation intersect. This role is fully onsite in Beaverton,
+Oregon. Senior Software Engineer
+
+=== RESPONSIBILITIES ===
+
+Design, develop, and maintain automation and backend processes to transform and visualize large-scale cloud billing data
+across multiple cloud platforms. Integrate data from APIs, build reporting pipelines, and enable actionable insights for
+internal stakeholders. Collaborate closely with analysts, architects, finance teams, and other engineers to enhance and
+evolve internal FinOps reporting tools. Implement CI/CD practices (e.g., Jenkins, CircleCI) to support continuous
+deployment and development workflows.
+
+=== APPLY ===
+
+coding best practices and conduct peer reviews to ensure quality, security, and maintainability of all deliverables.
+Contribute to backlog prioritization and sprint planning sessions by identifying impactful feature opportunities and
+process improvements. Participate in Agile ceremonies and provide feedback on development standards and engineering
+practices. Develop and maintain documentation for systems, APIs, and automation scripts. Support the continuous
+evolution of cloud cost management practices through technical innovation and data-driven recommendations. Senior
+Software Engineer
+
+=== QUALIFICATIONS ===
+
+8+ years of professional experience in software engineering, data engineering, or DevOps-related roles. Advanced
+proficiency in Python and SQL, including experience with large-scale data manipulation and transformation. Demonstrated
+experience integrating with and developing RESTful or GraphQL APIs. Strong understanding of CI/CD pipelines and
+infrastructure-as-code principles (e.g., Terraform, CloudFormation). Experience working with cloud platforms such as
+AWS, Azure, or GCP; Azure experience is highly desirable. Familiarity with NoSQL databases, serverless data processing,
+and modern data structures. Solid grasp of software engineering fundamentals, version control (e.g., GitHub), and Agile
+development frameworks. Proven ability to communicate effectively with senior leadership and cross-functional teams.
+Self-starter with the ability to prioritize and deliver results with minimal supervision. Strong analytical mindset and
+passion for driving automation, process improvement, and efficiency. Compensation: Up to $68.67/hr. (DOE) VanderHouwen
+Contractors Enjoy Exceptional Benefit Perks! As an eligible contract employee with VanderHouwen, you'll have access to a
+full suite of
+
+=== BENEFITS ===
+
+designed with your well-being in mind. Our comprehensive package includes medical, dental, vision, life insurance,
+short- and long-term disability, and a matching 401(k) to help secure your future. Meet VanderHouwen What kind of
+recruiter do you see yourself working with? One who prioritizes your best interest, no matter what? VanderHouwen does,
+and we're in it for the long game! Our recruiters focus on YOU, building meaningful, long-term relationships while
+developing a deep understanding of companies' staffing needs and workplace cultures. This approach helps us find an
+ideal job match that aligns with your unique career aspirations and goals. VanderHouwen is an award-winning, Women &
+Diversity-Owned, WBENC certified professional staffing firm. Founded in 1987, VanderHouwen places experienced
+professionals across the nation! Our recruitment teams specialize in either Technology and IT, Engineering, Human
+Resources, or Accounting and Finance career markets. Partner with us to land your next exciting career! VanderHouwen is
+an Equal Opportunity Employer and participates in E-Verify. VanderHouwen does not discriminate based on race, color,
+religion, sex, national origin, age, disability, or any other characteristic protected by applicable local, state, or
+federal civil rights laws.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, y...

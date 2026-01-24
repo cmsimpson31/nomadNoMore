@@ -1,0 +1,136 @@
+Source URL: https://www.adzuna.com/details/5465478797?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-26 13:52:35
+Content Length: 9620 characters
+================================================================================
+
+Systems Engineer ❮ back to last search NetX Portland, Oregon $88,848 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job Job DescriptionJob Description NetX is a leading provider of DAM software for museums, heritage, and
+businesses from around the world. We’re a smaller company located in Portland, Oregon. We’re a passionate, collaborative
+team that believes in building not just software, but also relationships with our customers. This endeavor started more
+than 20 years ago, and continues to grow, thrive and excel. We are currently looking for the right person to grow with
+us as we expand our customer base. Visit www.netx.net to learn more about us. Objective NetX’s Systems Engineer looks at
+what's going on in our systems, and figures out how to fix it, which sometimes means designing new solutions from
+scratch. You will be part of a talented team of engineers that demonstrate superb technical competency, delivering
+mission critical infrastructure and ensuring the highest levels of availability, performance and security. In addition,
+you are responsible for providing advice regarding the appropriate hardware and/or software to ensure our SaaS platform
+remains robust and performant. We're looking for a team player to be a part of our dynamic, flexible environment, where
+we adhere to an approach inspired by the Shape Up methodology. We encourage self-organization and a collaborative
+atmosphere where team members from various functions work together to plan, prioritize, and execute tasks effectively.
+We'd love to hear from you if you're ready to contribute to our forward-thinking approach.
+
+=== RESPONSIBILITIES ===
+
+● Manage and monitor all installed systems and infrastructure. ● Install, configure, test and maintain systems,
+application software and system management tools. ● Proactively ensure the highest levels of systems and infrastructure
+availability. ● Monitor and test application performance for potential bottlenecks, identify possible solutions, and
+work with developers to implement those fixes. ● Maintain security, backup, and redundancy strategies. ● Write and
+maintain custom (e.g. Ansible) scripts to increase system efficiency and lower the human intervention time on any tasks.
+● Participate in the design of information and operational support systems. ● Liaise with vendors for problem
+resolution. ● When addressing an issue, prioritize seeking a solution that resolves the problem in a more sustainable,
+long-term manner. ● Strive for automation. Actively working to implement automated processes and systems within the
+infrastructure. ● Actively search for areas where recurring reactivity can be transformed into proactive solutions. ●
+On-call rotation — tier 1 and tier 2 (See: NetX Incident Response Process). ● Assist Support on Ops and Platform related
+technical issues (Tier 2).
+
+=== REQUIREMENTS ===
+
+● BS/MS degree in Computer Science, Engineering or a related subject. ● Proven working experience in installing,
+configuring and troubleshooting UNIX /Linux based environments. ● Solid experience in the administration and performance
+tuning of application stacks (e.g.,Tomcat, Apache, NGINX). ● Solid Cloud experience, preferably in AWS. ● Experience
+with virtualization and containerization (e.g., Docker, Kubernetes, VMware, Virtual Box). ● Experience with monitoring
+and observability systems (e.g., Nagios/Icigna, Prometheus, Grafana). ● Experience with automation software (e.g.,
+Ansible). ● Solid scripting skills (e.g., shell scripts, Python). ● Solid networking knowledge (OSI network layers,
+TCP/IP).
+
+=== BENEFITS ===
+
+We offer a competitive salary along with a
+
+=== BENEFITS ===
+
+package that includes: ● Medical, Dental, and Vision Insurance ● Life and Short/Long Term Disability Insurance ● 401k
+Retirement with Employer Match ● PTO ● Paid Holidays ● Commuting Expense Assistance ● Flexible working arrangements ●
+Friendly dogs are welcome in the office!
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Systems Engineer ESTIMATED: $169,000 per year ? Lam Research Tualatin,
+Oregon, 97062 Systems Engineer ESTIMATED: $165,713 per year ? Lam Research Tualatin, Oregon, 97062 Systems Engineer
+ESTIMATED: $111,611 per year ? NetX Portland Oregon System Engineer 81750.0-109000.0 per year Vervent Portland, Oregon,
+97267 Senior Systems Engineer ESTIMATED: $199,445 per year ? DSJ Global USA, Oregon, Portland Popular searches Embedded
+systems Portland, OR Back to last search ❮ back to last search Receive similar jobs by email No thanks, take me to the
+job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job NetX Portland, Oregon $88,848 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job Job DescriptionJob Description NetX is a leading provider of DAM software for museums, heritage, and
+businesses from around the world. We’re a smaller company located in Portland, Oregon. We’re a passionate, collaborative
+team that believes in building not just software, but also relationships with our customers. This endeavor started more
+than 20 years ago, and continues to grow, thrive and excel. We are currently looking for the right person to grow with
+us as we expand our customer base. Visit www.netx.net to learn more about us. Objective NetX’s Systems Engineer looks at
+what's going on in our systems, and figures out how to fix it, which sometimes means designing new solutions from
+scratch. You will be part of a talented team of engineers that demonstrate superb technical competency, delivering
+mission critical infrastructure and ensuring the highest levels of availability, performance and security. In addition,
+you are responsible for providing advice regarding the appropriate hardware and/or software to ensure our SaaS platform
+remains robust and performant. We're looking for a team player to be a part of our dynamic, flexible environment, where
+we adhere to an approach inspired by the Shape Up methodology. We encourage self-organization and a collaborative
+atmosphere where team members from various functions work together to plan, prioritize, and execute tasks effectively.
+We'd love to hear from you if you're ready to contribute to our forward-thinking approach.
+
+=== RESPONSIBILITIES ===
+
+● Manage and monitor all installed systems and infrastructure. ● Install, configure, test and maintain systems,
+application software and system management tools. ● Proactively ensure the highest levels of systems and infrastructure
+availability. ● Monitor and test application performance for potential bottlenecks, identify possible solutions, and
+work with developers to implement those fixes. ● Maintain security, backup, and redundancy strategies. ● Write and
+maintain custom (e.g. Ansible) scripts to increase system efficiency and lower the human intervention time on any tasks.
+● Participate in the design of information and operational support systems. ● Liaise with vendors for problem
+resolution. ● When addressing an issue, prioritize seeking a solution that resolves the problem in a more sustainable,
+long-term manner. ● Strive for automation. Actively working to implement automated processes and systems within the
+infrastructure. ● Actively search for areas where recurring reactivity can be transformed into proactive solutions. ●
+On-call rotation — tier 1 and tier 2 (See: NetX Incident Response Process). ● Assist Support on Ops and Platform related
+technical issues (Tier 2).
+
+=== REQUIREMENTS ===
+
+● BS/MS degree in Computer Science, Engineering or a related subject. ● Proven working experience in installing,
+configuring and troubleshooting UNIX /Linux based environments. ● Solid experience in the administration and performance
+tuning of application stacks (e.g.,Tomcat, Apache, NGINX). ● Solid Cloud experience, preferably in AWS. ● Experience
+with virtualization and containerization (e.g., Docker, Kubernetes, VMware, Virtual Box). ● Experience with monitoring
+and observability systems (e.g., Nagios/Icigna, Prometheus, Grafana). ● Experience with automation software (e.g.,
+Ansible). ● Solid scripting skills (e.g., shell scripts, Python). ● Solid networking knowledge (OSI network layers,
+TCP/IP).
+
+=== BENEFITS ===
+
+We offer a competitive salary along with a
+
+=== BENEFITS ===
+
+package that includes: ● Medical, Dental, and Vision Insurance ● Life and Short/Long Term Disability Insurance ● 401k
+Retirement with Employer Match ● PTO ● Paid Holidays ● Commuting Expense Assistance ● Flexible working arrangements ●
+Friendly dogs are welcome in the office!
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Systems Engineer ESTIMATED: $169,000 per year ? Lam Research Tualatin,
+Oregon, 97062 Systems Engineer ESTIMATED: $165,713 per year ? Lam Research Tualatin, Oregon, 97062 Systems Engineer
+ESTIMATED: $111,611 per year ? NetX Portland Oregon System Engineer 81750.0-109000.0 per year Vervent Portland, Oregon,
+97267 Senior Systems Engineer ESTIMATED: $199,445 per year ? DSJ Global USA, Oregon, Portland Popular searches Embedded
+systems Portland, OR Back to last search ❮ back to last search Receive similar jobs by email No thanks, take me to the
+job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job

@@ -1,0 +1,4 @@
+URL: https://jooble.org/SearchResult?closedJob=True&loc=4&rgns=Portland%2C%20OR&ukw=dental%20therapist
+Scraped: 2025-10-25 21:28:57
+Content Length: 9793 characters
+Folder UID: 46b37ea1

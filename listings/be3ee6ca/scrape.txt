@@ -1,0 +1,132 @@
+Source URL: https://www.adzuna.com/details/5464692241?se=IiIaFRWy8BGrA4crpEIj3A&utm_medium=api&utm_source=06b80e21&v=AE617073BC23EC05F5C7BA055B2396CD47E7C4D1
+Scraped at: 2025-10-25 19:44:14
+Content Length: 9967 characters
+================================================================================
+
+AWS Solution Architect ❮ back to last search TEKsystems Portland, Oregon, 97240 $176,741 per year - estimated ? NEW
+REMOTE
+
+=== APPLY ===
+
+for this job Think of TEKsystems Global Services (TGS) as the growth solution for enterprises today. We unleash growth
+through technology, strategy, design, execution and operations with a customer-first mindset for bold business leaders.
+We deliver cloud, data and customer experience solutions. Our partnerships with leading cloud, design and business
+intelligence platforms fuel our expertise. We value deep relationships, dedication to serving others and inclusion. We
+drive positive outcomes for our people and our business, and we stay true to our commitments and act in harmony with our
+words. We exist to create significant opportunity for people to achieve fulfillment through career success. Ready to
+join us? Let's partner. Together, we can accomplish amazing things. Here's what the opportunity supported through our
+TGS Talent Acquisition Team requires: The AWS Solutions Architect will work with and enable TEKsystems Global Services
+sales and solutions teams and customers to accelerate their cloud (AWS) adoption journey. Driving technical solutioning
+of customer engagements, they will have an exciting opportunity to help customers maximize the
+
+=== BENEFITS ===
+
+of the cloud (AWS) through cloud modernization. They must be effective at working with customers, sales, partner sales
+and Practice CoEs to develop, and close deals focused on how the customer plans to use cloud computing (AWS) to
+accomplish their business goals. Types of projects could include but are not limited to: migrating and modernizing
+applications, including large-scale data center migrations, system integration, data augmentation, and custom
+application refactoring. As a full-stack technology and talent services provider, we support our clients across the
+globe in realizing the potential of cloud-native solutions, AI, and digital modernization. We're looking for passionate
+technologists who thrive in dynamic environments and are eager to shape the future of enterprise AI. At TEKsystems
+Global Services, we partner with forward-thinking enterprises to drive innovation and transformation through
+cutting-edge technology. Working with strategic customers, the Solution Architect will help them transform traditional
+and legacy workloads by designing modern target architectures optimized for business agility, innovation, performance,
+resiliency, cost, and more. Working alongside our internal teams, they will have an understanding our customer's key
+business drivers as well as the existing application architecture(s) to solutions and implementation plans that help
+them accomplish their key objectives. As a crucial part of this role, the Solution Architect will collaborate with
+Practice & Delivery, and our internal partner teams to ensure successful creation of statements of work that
+successfully translates the needs of the customer while optimizing the use of our AWS Partner programs that we have
+access through due to Competencies and Service Delivery Programs. They will have the ability to gain hands-on technical
+credibility with internal, as well as customer technical leaders and will mentor other solution architects on AWS best
+practices. Role Overview: We are seeking a highly skilled Presales Solution Architect with deep experience in AWS
+Generative AI services to join our growing cloud and AI consulting practice. This role is pivotal in shaping client
+engagements by designing innovative, scalable, and secure solutions that leverage AWS's native GenAI capabilities such
+as Amazon Bedrock, Amazon SageMaker, and Amazon Q. You will work closely with sales, delivery, and partner teams to
+understand client needs, craft compelling technical solutions, and drive adoption of AWS GenAI services across
+industries. Key
+
+=== RESPONSIBILITIES ===
+
+: - Lead technical discovery sessions with clients to understand business challenges and identify opportunities for
+GenAI adoption. - Architect end-to-end solutions using AWS native GenAI services including Amazon Bedrock, SageMaker,
+Amazon Q, and related ML/AI tools. - Collaborate with sales and engagement teams to develop proposals, statements of
+work (SOWs), and proof-of-concept (POC) strategies. - Translate complex business
+
+=== REQUIREMENTS ===
+
+into scalable, secure, and cost-effective GenAI architectures. - Present technical solutions to both technical and
+non-technical stakeholders, articulating the business value of GenAI. - Stay current with AWS GenAI service updates and
+industry trends to inform solution design and client strategy. - Mentor internal teams and contribute to the development
+of reusable solution patterns and accelerators. Basic
+
+=== QUALIFICATIONS ===
+
+: - 5+ years of experience in cloud architecture, with at least 2 years focused on AWS GenAI services. - Proven
+experience designing and deploying solutions using Amazon Bedrock, SageMaker, and other AWS AI/ML services. - Strong
+understanding of LLMs, prompt engineering, vector databases, and retrieval-augmented generation (RAG) patterns. -
+Experience in presales or client-facing solutioning roles within a consulting or professional services environment. -
+Familiarity with cloud-native architectures, microservices, and event-driven design patterns. - Excellent communication
+and presentation skills. Preferred
+
+=== QUALIFICATIONS ===
+
+: - AWS Certified Solutions Architect - Professional or AWS Certified Machine Learning - Specialty. - Experience with
+enterprise-scale GenAI use cases such as intelligent document processing, chatbots, code generation, or knowledge
+search. - Hands-on experience with Python, LangChain, or similar frameworks for GenAI orchestration. - Understanding of
+data privacy, security, and compliance considerations in GenAI deployments. - Experience working with cross-functional
+teams including data scientists, engineers, and business stakeholders. Why Join Us? - Work with Fortune 500 clients on
+transformative AI initiatives. - Access to AWS Partner programs and cutting-edge GenAI tools. - Collaborative,
+high-energy culture focused on innovation and impact. - Competitive compensation and comprehensive
+
+=== BENEFITS ===
+
+. Pay and
+
+=== BENEFITS ===
+
+The pay range for this position is $130000.00 - $200000.00/yr. We reserve the right to pay above or below the posted
+wage based on factors unrelated to sex, race, or any other protected classification. Additional earnings may be
+available through incentive programs like annual bonuses, profit sharing, etc.
+
+=== BENEFITS ===
+
+are subject to change and may be subject to specific elections, plan or program terms. Our benefit plans include the
+following: - Medical, dental & vision- 401(k)/Roth- Insurance (Basic/Supplemental Life & AD&D)- Short and long-term
+disability- Health & Dependent Care Spending Accounts (HSA & DCFSA)- Transportation
+
+=== BENEFITS ===
+
+- Employee Assistance Program- Tuition Assistance- Time Off/Leave (PTO, Paid Family Leave) Workplace Type This is a
+fully remote position. Application Deadline This position is anticipated to close on Nov 7, 2025. h4>About TEKsystems:
+We're partners in transformation. We help clients activate ideas and solutions to take advantage of a new world of
+opportunity. We are a team of 80,000 strong, working with over 6,000 clients, including 80% of the Fortune 500, across
+North America, Europe and Asia. As an industry leader in Full-Stack Technology Services, Talent Services, and real-world
+application, we work with progressive leaders to drive change. That's the power of true partnership. TEKsystems is an
+Allegis Group company. The company is an equal opportunity employer and will consider all applications without regards
+to race, sex, age, color, religion, national origin, veteran status, disability, sexual orientation, gender identity,
+genetic information or any characteristic protected by law. About TEKsystems and TEKsystems Global Services We're a
+leading provider of business and technology services. We accelerate business transformation for our customers. Our
+expertise in strategy, design, execution and operations unlocks business value through a range of solutions. We're a
+team of 80,000 strong, working with over 6,000 customers, including 80% of the Fortune 500 across North America, Europe
+and Asia, who partner with us for our scale, full-stack capabilities and speed. We're strategic thinkers, hands-on
+collaborators, helping customers capitalize on change and master the momentum of technology. We're building tomorrow by
+delivering business outcomes and making positive impacts in our global communities. TEKsystems and TEKsystems Global
+Services are Allegis Group companies. Learn more at TEKsystems.com. The company is an equal opportunity employer and
+will consider all applications without regard to race, sex, age, color, religion, national origin, veteran status,
+disability, sexual orientation, gender identity, genetic information or any characteristic protected by law.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Solution Architect ESTIMATED: $282,627 per year ? Calsoft Private
+Limited Portland, Oregon, 97204 WMS Solutions Architect ESTIMATED: $97,646 per year ? Genoa Employment Solutions
+Beaverton, Oregon Solutions Architect ESTIMATED: $130,988 per year ? Genoa Employment Solutions Beaverton, Oregon
+Solutions Architect $95,000 - $115,000 Opus Agency Beaverton, Oregon Solutions Architect $95,000 - $115,000 The Opus
+Group Beaverton, Oregon Popular searches Solutions architect Solutions architect in Portland, OR Portland, OR Back to
+last search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you
+agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job

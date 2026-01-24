@@ -1,0 +1,4 @@
+URL: https://www.jobsintrucks.com/cgi-local/driversearch.cgi?action=ViewJobDetails&JobIndNum=30113253&Source=jobg8-ao-cpc
+Scraped: 2025-10-25 21:34:15
+Content Length: 4528 characters
+Folder UID: f783c18e

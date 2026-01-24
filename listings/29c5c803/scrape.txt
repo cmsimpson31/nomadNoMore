@@ -1,0 +1,125 @@
+Source URL: https://www.adzuna.com/details/5463446407?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-25 20:06:15
+Content Length: 8302 characters
+================================================================================
+
+Software Development Engineer 3 - Linux kernel Experience is mandatory ❮ back to last search VTekis Consulting LLP
+Hillsboro, Oregon $126,800 per year - estimated ? EASY
+
+=== APPLY ===
+
+NEW
+
+=== APPLY ===
+
+for this job
+
+=== JOB DESCRIPTION ===
+
+Top Hard Skills (Minimum years experience required for each): 5-7 years of overall experience (required for SDE 3 level)
+Linux driver development Linux kernel development Low level debug and triage "Nice-to-Have" Skills: Deep understanding
+of operating system internals, hardware-software interaction, and low-level debugging. Proficiency with kernel build
+systems, version control (git), and open-source workflows. Ability to analyze and resolve complex system issues,
+including kernel panics and hardware faults. Familiarity with the full software development lifecycle, from
+
+=== REQUIREMENTS ===
+
+gathering to deployment and support. Detailed Ideal Candidate Profile: We're seeking a highly experienced Software
+Development Engineer with 5-7 years of focused experience in low-level development. The ideal candidate will be an
+expert in Linux kernel and device driver development (C, C++), capable of hitting the ground running to support and
+maintain core system components. You'll need deep expertise in operating system internals and low-level debugging to
+troubleshoot complex hardware compatibility and performance issues. This role requires someone who is independent,
+proactive, and can effectively manage priorities in a fast-paced environment while ensuring system stability and
+performance. Disqualifiers: Availability less than 18 months (candidates must have full 18 months availability) Not able
+to work onsite 3-4 days a week in Hillsboro, OR. Lack of strong C/C++ background for kernel/driver work. Team /
+Reporting Structure Context: The t-eam's primary function is focused on applying advanced principles of computer science
+and engineering to the design, development, support, and maintenance of the Linux kernel and device drivers. The role
+involves working on low-level software to enable hardware functionality, system stability, and performance across a
+variety of platforms. Strong Selling Points of the Role/Company: Work on cutting-edge, unreleased technology. Impactful
+Role: Directly contribute to core system stability and performance. Strong chance for extension based on quarterly
+budget. Role requires access to specialized equipment, prototypes or facilities. Job
+
+=== RESPONSIBILITIES ===
+
+Develop, enhance, and maintain core Linux kernel components to improve performance, support new hardware, and ensure
+system reliability. Design, implement, and debug device drivers for various hardware, guaranteeing seamless integration
+and functionality. Troubleshoot and resolve complex kernel and driver issues, including performance bottlenecks and
+hardware compatibility problems. Support production systems by monitoring kernel health, responding to incidents, and
+implementing necessary fixes. Collaborate with cross-functional engineering teams using proficiency in version control
+and open-source workflows. Regards, Mohammed ilyas, PH - 229-264-4024 or text - 229-469-1455 or you can share the
+updated resume at Mohammed@vtekis. com
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Software Development Engineer 3 ESTIMATED: $296,422 per year ?
+ManpowerGroup Hillsboro, Oregon, 97124 Linux Kernel & Device Driver Engineer $100,000 - $110,000 Blueprint Technologies
+Hillsboro, Oregon Software Development Engineer III ESTIMATED: $141,684 per year ? Harvey Nash Hillsboro, Oregon Senior
+Software Engineer - Developer Experience ESTIMATED: $170,258 per year ? ConductorOne Portland, Oregon Firmware Engineer
+$56–$62/hour Team Red Dog Hillsboro, Oregon, 97003 Popular searches Software development engineer Hillsboro, OR Back to
+last search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you
+agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job VTekis Consulting LLP Hillsboro, Oregon $126,800 per year - estimated ? EASY
+
+=== APPLY ===
+
+NEW
+
+=== APPLY ===
+
+for this job
+
+=== JOB DESCRIPTION ===
+
+Top Hard Skills (Minimum years experience required for each): 5-7 years of overall experience (required for SDE 3 level)
+Linux driver development Linux kernel development Low level debug and triage "Nice-to-Have" Skills: Deep understanding
+of operating system internals, hardware-software interaction, and low-level debugging. Proficiency with kernel build
+systems, version control (git), and open-source workflows. Ability to analyze and resolve complex system issues,
+including kernel panics and hardware faults. Familiarity with the full software development lifecycle, from
+
+=== REQUIREMENTS ===
+
+gathering to deployment and support. Detailed Ideal Candidate Profile: We're seeking a highly experienced Software
+Development Engineer with 5-7 years of focused experience in low-level development. The ideal candidate will be an
+expert in Linux kernel and device driver development (C, C++), capable of hitting the ground running to support and
+maintain core system components. You'll need deep expertise in operating system internals and low-level debugging to
+troubleshoot complex hardware compatibility and performance issues. This role requires someone who is independent,
+proactive, and can effectively manage priorities in a fast-paced environment while ensuring system stability and
+performance. Disqualifiers: Availability less than 18 months (candidates must have full 18 months availability) Not able
+to work onsite 3-4 days a week in Hillsboro, OR. Lack of strong C/C++ background for kernel/driver work. Team /
+Reporting Structure Context: The t-eam's primary function is focused on applying advanced principles of computer science
+and engineering to the design, development, support, and maintenance of the Linux kernel and device drivers. The role
+involves working on low-level software to enable hardware functionality, system stability, and performance across a
+variety of platforms. Strong Selling Points of the Role/Company: Work on cutting-edge, unreleased technology. Impactful
+Role: Directly contribute to core system stability and performance. Strong chance for extension based on quarterly
+budget. Role requires access to specialized equipment, prototypes or facilities. Job
+
+=== RESPONSIBILITIES ===
+
+Develop, enhance, and maintain core Linux kernel components to improve performance, support new hardware, and ensure
+system reliability. Design, implement, and debug device drivers for various hardware, guaranteeing seamless integration
+and functionality. Troubleshoot and resolve complex kernel and driver issues, including performance bottlenecks and
+hardware compatibility problems. Support production systems by monitoring kernel health, responding to incidents, and
+implementing necessary fixes. Collaborate with cross-functional engineering teams using proficiency in version control
+and open-source workflows. Regards, Mohammed ilyas, PH - 229-264-4024 or text - 229-469-1455 or you can share the
+updated resume at Mohammed@vtekis. com
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Software Development Engineer 3 ESTIMATED: $296,422 per year ?
+ManpowerGroup Hillsboro, Oregon, 97124 Linux Kernel & Device Driver Engineer $100,000 - $110,000 Blueprint Technologies
+Hillsboro, Oregon Software Development Engineer III ESTIMATED: $141,684 per year ? Harvey Nash Hillsboro, Oregon Senior
+Software Engineer - Developer Experience ESTIMATED: $170,258 per year ? ConductorOne Portland, Oregon Firmware Engineer
+$56–$62/hour Team Red Dog Hillsboro, Oregon, 97003 Popular searches Software development engineer Hillsboro, OR Back to
+last search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you
+agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job

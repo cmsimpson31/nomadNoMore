@@ -3,3 +3,10 @@ pandas
 python-dotenv
 openai
 sqlalchemy
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+undetected-chromedriver
+setuptools
+

@@ -1,0 +1,4 @@
+URL: https://jooble.org/SearchResult?closedJob=True&loc=4&rgns=Keizer%2C%20OR&ukw=dentist
+Scraped: 2025-10-25 21:18:19
+Content Length: 10003 characters
+Folder UID: 64ef274c

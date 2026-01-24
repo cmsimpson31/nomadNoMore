@@ -19,15 +19,72 @@ class JobStorage:
     def _init_database(self):
         """Initialize the SQLite database with required tables."""
         with sqlite3.connect(self.db_path) as conn:
+            # Create table with all job fields
             conn.execute("""
                 CREATE TABLE IF NOT EXISTS processed_jobs (
                     listing_id TEXT PRIMARY KEY,
                     date_processed TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                     employer TEXT,
                     job_title TEXT,
-                    location TEXT
+                    job_description TEXT,
+                    pay TEXT,
+                    location TEXT,
+                    benefits TEXT,
+                    training_required TEXT,
+                    training_provided TEXT,
+                    company_homepage TEXT,
+                    url TEXT,
+                    date_posted TEXT,
+                    scrape_uid TEXT
                 )
             """)
+            
+            # Add new columns to existing table if they don't exist (for backward compatibility)
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN job_description TEXT")
+            except sqlite3.OperationalError:
+                pass  # Column already exists
+            
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN pay TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN benefits TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN training_required TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN training_provided TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN company_homepage TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN url TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN date_posted TEXT")
+            except sqlite3.OperationalError:
+                pass
+                
+            try:
+                conn.execute("ALTER TABLE processed_jobs ADD COLUMN scrape_uid TEXT")
+            except sqlite3.OperationalError:
+                pass
+            
             conn.commit()
     
     def get_seen_ids(self) -> Set[str]:
@@ -55,14 +112,25 @@ class JobStorage:
             for job in jobs:
                 try:
                     conn.execute("""
-                        INSERT OR IGNORE INTO processed_jobs 
-                        (listing_id, employer, job_title, location)
-                        VALUES (?, ?, ?, ?)
+                        INSERT OR REPLACE INTO processed_jobs 
+                        (listing_id, employer, job_title, job_description, pay, location,
+                         benefits, training_required, training_provided, company_homepage,
+                         url, date_posted, scrape_uid)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """, (
                         job.get('listing_id', ''),
                         job.get('employer', ''),
                         job.get('job_title', ''),
-                        job.get('location', '')
+                        job.get('job_description', ''),
+                        job.get('pay', ''),
+                        job.get('location', ''),
+                        job.get('benefits', 'NA'),
+                        job.get('training_required', 'NA'),
+                        job.get('training_provided', 'NA'),
+                        job.get('company_homepage', ''),
+                        job.get('url', ''),
+                        job.get('date_posted', ''),
+                        job.get('scrape_uid', '')
                     ))
                 except Exception as e:
                     print(f"Error saving job {job.get('listing_id', 'unknown')}: {e}")

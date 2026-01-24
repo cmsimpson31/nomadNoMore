@@ -14,16 +14,21 @@ class LLMEnricher:
     
     PROMPT_TEMPLATE = """You are extracting structured job data.
 
-Given the job description below, return JSON with:
+Given the job information below, return JSON with:
 - benefits
 - training_required  
 - training_provided
+- company_homepage
+
+For company_homepage, provide the main business website URL (not job boards or application pages).
+Examples: "https://nike.com", "https://providence.org", "https://intel.com"
 
 Only fill a field if you are at least 80% confident in your inference.
 Otherwise, return "NA".
 
-Job Description:
-{description}
+Company: {company}
+Job Title: {job_title}
+Job Description: {description}
 
 Return only valid JSON with no additional text."""
 
@@ -68,33 +73,39 @@ Return only valid JSON with no additional text."""
     def _enrich_single_job(self, job: Dict) -> Dict:
         """Enrich a single job with LLM-inferred fields."""
         description = job.get('job_description', '')
+        company = job.get('employer', '')
+        job_title = job.get('job_title', '')
         
         # Skip enrichment if no description
         if not description or len(description.strip()) < 50:
             job.update({
                 'benefits': 'NA',
                 'training_required': 'NA',
-                'training_provided': 'NA'
+                'training_provided': 'NA',
+                'company_homepage': ''
             })
             return job
         
         # Call LLM for inference
-        inferred_data = self._call_llm(description)
+        inferred_data = self._call_llm(company, job_title, description)
         
         # Update job with inferred fields
         job.update({
             'benefits': inferred_data.get('benefits', 'NA'),
             'training_required': inferred_data.get('training_required', 'NA'),
-            'training_provided': inferred_data.get('training_provided', 'NA')
+            'training_provided': inferred_data.get('training_provided', 'NA'),
+            'company_homepage': inferred_data.get('company_homepage', 'NA')
         })
         
         return job
     
-    def _call_llm(self, description: str) -> Dict:
+    def _call_llm(self, company: str, job_title: str, description: str) -> Dict:
         """
-        Call the LLM to infer missing fields from job description.
+        Call the LLM to infer missing fields from job information.
         
         Args:
+            company: Company/employer name
+            job_title: Job title
             description: Job description text
             
         Returns:
@@ -106,7 +117,11 @@ Return only valid JSON with no additional text."""
             if len(description) > max_chars:
                 description = description[:max_chars] + "..."
             
-            prompt = self.PROMPT_TEMPLATE.format(description=description)
+            prompt = self.PROMPT_TEMPLATE.format(
+                company=company,
+                job_title=job_title,
+                description=description
+            )
             
             response = self.client.chat.completions.create(
                 model=self.model,
@@ -126,11 +141,11 @@ Return only valid JSON with no additional text."""
                 return self._validate_response(parsed_data)
             except json.JSONDecodeError:
                 print(f"Invalid JSON response: {content}")
-                return {'benefits': 'NA', 'training_required': 'NA', 'training_provided': 'NA'}
+                return {'benefits': 'NA', 'training_required': 'NA', 'training_provided': 'NA', 'company_homepage': ''}
                 
         except Exception as e:
             print(f"LLM API error: {e}")
-            return {'benefits': 'NA', 'training_required': 'NA', 'training_provided': 'NA'}
+            return {'benefits': 'NA', 'training_required': 'NA', 'training_provided': 'NA', 'company_homepage': ''}
     
     def _validate_response(self, data: Dict) -> Dict:
         """
@@ -144,7 +159,7 @@ Return only valid JSON with no additional text."""
         """
         validated = {}
         
-        for field in ['benefits', 'training_required', 'training_provided']:
+        for field in ['benefits', 'training_required', 'training_provided', 'company_homepage']:
             value = data.get(field, 'NA')
             
             # Clean up the value
@@ -153,6 +168,16 @@ Return only valid JSON with no additional text."""
                 # Convert empty strings to NA
                 if not value or value.lower() in ['none', 'n/a', 'not specified', 'unknown']:
                     value = 'NA'
+                
+                # Special validation for company_homepage
+                if field == 'company_homepage':
+                    if value == 'NA' or not value:
+                        value = ''  # Leave blank instead of NA
+                    elif not value.startswith(('http://', 'https://')):
+                        if '.' in value:  # Looks like a domain
+                            value = f'https://{value}'
+                        else:
+                            value = ''  # Leave blank if not a valid URL
             else:
                 value = 'NA'
             
@@ -175,10 +200,11 @@ def enrich_fields(df: pd.DataFrame) -> pd.DataFrame:
     
     if not api_key:
         print("Warning: OPENAI_API_KEY not found. Skipping LLM enrichment.")
-        # Fill with NA values
+        # Fill with NA values (except company_homepage which stays blank)
         df['benefits'] = 'NA'
         df['training_required'] = 'NA'
         df['training_provided'] = 'NA'
+        df['company_homepage'] = ''
         return df
     
     enricher = LLMEnricher(api_key)
@@ -186,3 +212,4 @@ def enrich_fields(df: pd.DataFrame) -> pd.DataFrame:
     enriched_jobs = enricher.enrich_jobs(jobs_list)
     
     return pd.DataFrame(enriched_jobs)
+

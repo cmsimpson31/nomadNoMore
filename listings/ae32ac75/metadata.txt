@@ -1,0 +1,4 @@
+URL: https://jooble.org/SearchResult?closedJob=True&loc=4&rgns=Beaverton%2C%20OR&ukw=dental%20therapist
+Scraped: 2025-10-25 21:10:50
+Content Length: 10003 characters
+Folder UID: ae32ac75

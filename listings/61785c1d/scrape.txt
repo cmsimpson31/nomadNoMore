@@ -1,0 +1,122 @@
+Source URL: https://www.adzuna.com/details/5466568028?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-28 15:02:03
+Content Length: 8481 characters
+================================================================================
+
+Software Engineer 5 ❮ back to last search estaffing Inc Beaverton, Oregon, 97005 $153,018 per year - estimated ? EASY
+
+=== APPLY ===
+
+NEW
+
+=== APPLY ===
+
+for this job Job Title- Software Engineer 5 Location- Beaverton, OR Reporting Type- Onsite Work Timing- Regular Hours-
+Monday to Friday, 9am to 5pm Duration: 7 months Summary Location: WHQ, 4-1, open to relocation - they need start day 1
+on campus Project: Looking for a Principal Full stack Engineer to develop a newer Company Media Platform tool. Product
+support for media and picture assets, managing the platform and stack. They'll support internal and external end users
+with minor enhancements and production fixes as needed. NOT looking for (immediate disqualifications): JAVA - they will
+be too process oriented and not a team fit. I have been instructed to disqualify any candidates with Java experience.
+Must Have: Full Stack Engineering experience in React/Redux, Javascript and TypeScript eco-system. Strong experience
+with Node JS and AWS Familiar with terraform Nice to Haves: Experience with graphQL, git/github actions, Ai tools -
+clod, event based architecture Start up experience, has built up products from the beginning of the lifecycle Enjoys
+working in fast paced environments with not a lot of existing processing - it is a loose flow team. This is an advanced
+engineering team - "gloves off" environment. They need to be proactive and reactive to change and passionate about what
+they do" Expert Full-stack Engineer Company Media Platform Location: WHQ, 4-1 (on campus, open to relocation; candidates
+must be able to start Day 1 on site) Project: Development of a new Company Media Platform tool supporting images and
+video asset management, and ongoing enhancements. The engineer will support both internal and external end users.
+
+=== RESPONSIBILITIES ===
+
+Lead the design and implementation of user-facing features in web applications. Design scalable and maintainable
+frontend architectures (originally listed as Vue3 and TypeScript; for this project, React/Redux is required). Conduct
+and participate in code reviews. Optimize frontend performance. Write unit and end-to-end tests. Maintain technical
+documentation. Collaborate closely with backend developers, designers, and other team members. Skills Deep Expertise in
+TypeScript, JavaScript (ES6+), HTML5, CSS3 (including preprocessors like SASS/LESS). Experience with responsive and
+mobile-first design. Integration with RESTful APIs. Proficiency with Git and related workflows. Familiarity with build
+tools (Webpack, Babel, npm/yarn). Debugging using browser developer tools. Experience with CI/CD pipelines. Strong
+problem-solving and creative thinking skills.
+
+=== REQUIREMENTS ===
+
+Must Have Frontend Experience: Expertise in React/Redux, JavaScript, and the TypeScript ecosystem. Typerscript & AWS:
+Cloudfront, Lambda, SNS, SQS, S3, Eventbridge, MediaConvert, Translate, Transcribe, Cloudwatch Infrastructure as Code:
+Terraform. Nice to Haves Experience with GraphQL, Git/GitHub Actions, and AI tools (e.g., cloud-based solutions).
+Exposure to event-based architecture. Startup experience or having built products from the ground up. Enjoys working in
+fast-paced, loosely structured environments with minimal existing processes. Experience in advanced engineering
+teams-"gloves off" environment, requiring both proactive and reactive approaches to change. Passion for engineering and
+adaptability to evolving
+
+=== REQUIREMENTS ===
+
+.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Software Engineer ESTIMATED: $153,495 per year ? NIKE, Inc. Beaverton,
+Oregon, 97078 Software Engineer ESTIMATED: $159,106 per year ? NIKE, Inc. Beaverton, Oregon, 97078 Software Engineer
+ESTIMATED: $104,787 per year ? Sage Beaverton, Oregon, 97075 Software Engineer ESTIMATED: $99,168 per year ? Sage
+Beaverton, Oregon, 97075 Electrical Engineer 5 ESTIMATED: $116,050 per year ? CDM Smith Hillsboro, Oregon, 97124 Popular
+searches Software engineer West Slope, OR Back to last search ❮ back to last search Receive similar jobs by email No
+thanks, take me to the job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job estaffing Inc Beaverton, Oregon, 97005 $153,018 per year - estimated ? EASY
+
+=== APPLY ===
+
+NEW
+
+=== APPLY ===
+
+for this job Job Title- Software Engineer 5 Location- Beaverton, OR Reporting Type- Onsite Work Timing- Regular Hours-
+Monday to Friday, 9am to 5pm Duration: 7 months Summary Location: WHQ, 4-1, open to relocation - they need start day 1
+on campus Project: Looking for a Principal Full stack Engineer to develop a newer Company Media Platform tool. Product
+support for media and picture assets, managing the platform and stack. They'll support internal and external end users
+with minor enhancements and production fixes as needed. NOT looking for (immediate disqualifications): JAVA - they will
+be too process oriented and not a team fit. I have been instructed to disqualify any candidates with Java experience.
+Must Have: Full Stack Engineering experience in React/Redux, Javascript and TypeScript eco-system. Strong experience
+with Node JS and AWS Familiar with terraform Nice to Haves: Experience with graphQL, git/github actions, Ai tools -
+clod, event based architecture Start up experience, has built up products from the beginning of the lifecycle Enjoys
+working in fast paced environments with not a lot of existing processing - it is a loose flow team. This is an advanced
+engineering team - "gloves off" environment. They need to be proactive and reactive to change and passionate about what
+they do" Expert Full-stack Engineer Company Media Platform Location: WHQ, 4-1 (on campus, open to relocation; candidates
+must be able to start Day 1 on site) Project: Development of a new Company Media Platform tool supporting images and
+video asset management, and ongoing enhancements. The engineer will support both internal and external end users.
+
+=== RESPONSIBILITIES ===
+
+Lead the design and implementation of user-facing features in web applications. Design scalable and maintainable
+frontend architectures (originally listed as Vue3 and TypeScript; for this project, React/Redux is required). Conduct
+and participate in code reviews. Optimize frontend performance. Write unit and end-to-end tests. Maintain technical
+documentation. Collaborate closely with backend developers, designers, and other team members. Skills Deep Expertise in
+TypeScript, JavaScript (ES6+), HTML5, CSS3 (including preprocessors like SASS/LESS). Experience with responsive and
+mobile-first design. Integration with RESTful APIs. Proficiency with Git and related workflows. Familiarity with build
+tools (Webpack, Babel, npm/yarn). Debugging using browser developer tools. Experience with CI/CD pipelines. Strong
+problem-solving and creative thinking skills.
+
+=== REQUIREMENTS ===
+
+Must Have Frontend Experience: Expertise in React/Redux, JavaScript, and the TypeScript ecosystem. Typerscript & AWS:
+Cloudfront, Lambda, SNS, SQS, S3, Eventbridge, MediaConvert, Translate, Transcribe, Cloudwatch Infrastructure as Code:
+Terraform. Nice to Haves Experience with GraphQL, Git/GitHub Actions, and AI tools (e.g., cloud-based solutions).
+Exposure to event-based architecture. Startup experience or having built products from the ground up. Enjoys working in
+fast-paced, loosely structured environments with minimal existing processes. Experience in advanced engineering
+teams-"gloves off" environment, requiring both proactive and reactive approaches to change. Passion for engineering and
+adaptability to evolving
+
+=== REQUIREMENTS ===
+
+.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Software Engineer ESTIMATED: $153,495 per year ? NIKE, Inc. Beaverton,
+Oregon, 97078 Software Engineer ESTIMATED: $159,106 per year ? NIKE, Inc. Beaverton, Oregon, 97078 Software Engineer
+ESTIMATED: $104,787 per year ? Sage Beaverton, Oregon, 97075 Software Engineer ESTIMATED: $99,168 per year ? Sage
+Beaverton, Oregon, 97075 Electrical Engineer 5 ESTIMATED: $116,050 per year ? CDM Smith Hillsboro, Oregon, 97124

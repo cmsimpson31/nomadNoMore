@@ -1,0 +1,4 @@
+URL: https://www.uber.com/us/en/s/d/kochab/?ad_id=442D3839363639313334393635336263313964613137383537613635613632326365&adgroup_id=CM2250143_ZipRecruiter&campaign_id=CM2250143&cid=e63d3628-cf66-42bf-9b39-ef23ef311cfb&creative_name=gte15d&jClickId=45b5395c-65f6-466c-9d92-3eb00d6f963d&utm_campaign=CM2250143-US-GreenBayWI_o-d&utm_content=US-GreenBayWI_ZipRecruiter&utm_medium=jobboards&utm_source=Exchange&utm_term=45b5395c-65f6-466c-9d92-3eb00d6f963d
+Scraped: 2025-10-28 14:04:53
+Content Length: 10003 characters
+Folder UID: d101326b

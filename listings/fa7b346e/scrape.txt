@@ -1,0 +1,116 @@
+Source URL: https://www.adzuna.com/details/5464365039?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-25 15:31:07
+Content Length: 10003 characters
+================================================================================
+
+Firmware Engineer ❮ back to last search Team Red Dog Hillsboro, Oregon, 97003 $56–$62/hour NEW
+
+=== APPLY ===
+
+for this job Team Red Dog is seeking a talented Firmware Engineer to join our Global Tech is client’s high performance
+team, located in Hillsboro, Oregon . This hybrid role is perfect for candidates who thrive on solving complex, low-level
+software challenges, designing and maintaining kernel components, and driving hardware-software integration across
+multiple platforms. If you have a passion for Linux kernel development and enjoy working on performance-critical
+systems, this opportunity is made for you. Top Required Skills (Must Haves): Linux Driver Development: Design,
+implement, and debug device drivers for a range of hardware devices to ensure seamless integration with the Linux
+kernel. Linux Kernel Development: Develop, enhance, and maintain Linux kernel components to support new hardware
+features, improve system performance, and maintain reliability. Low-Level Debug and Triage: Troubleshoot and resolve
+kernel and driver issues, including performance bottlenecks, hardware compatibility problems, and system crashes.
+Opportunity Overview: This role offers the chance to work on cutting-edge systems where your contributions directly
+impact system stability, hardware functionality, and performance. You’ll be part of a highly skilled team focused on
+Linux kernel innovation, with the ability to work on diverse platforms and complex hardware-software integration
+projects. How you will make an impact: Develop, enhance, and maintain Linux kernel components. Design, implement, and
+debug device drivers for various hardware devices. Troubleshoot and resolve kernel and driver issues including hardware
+compatibility and performance bottlenecks. Support production systems by monitoring kernel and driver health and
+implementing necessary fixes. Collaborate with cross-functional teams to ensure seamless integration of software and
+hardware. The expertise you bring: Bachelor’s degree in Computer Science, Software Engineering, or a related field. 5–7
+years of experience in Linux kernel development and device driver programming (C/C++). Deep understanding of OS
+internals, hardware-software interaction, and low-level debugging. Proficiency with kernel build systems, version
+control (git), and open-source workflows. Familiarity with the full software development lifecycle. Excellent verbal and
+written communication skills. Ability to work independently and manage priorities in a fast-paced environment. What
+makes a candidate highly successful in this role: Strong experience in Linux kernel development and device driver
+programming. Ability to analyze and resolve complex system issues, including kernel panics and hardware faults.
+Exceptional problem-solving skills with attention to performance optimization and system reliability. Ability to
+collaborate effectively with technical teams while maintaining independent ownership of critical projects. Why Work with
+Team Red Dog? At Team Red Dog, people are at the heart of everything we do. Our commitment to personalized service and
+our deep experience in matching talented professionals with meaningful roles at some of the world’s most inspiring
+companies is what sets us apart. We take the time to understand your unique skills, strengths, and passions—because we
+believe your career should reflect who you are. Whether you're looking to grow, pivot, or simply find a place where your
+work truly matters, we offer opportunities that empower you to make a positive impact. With excellent
+
+=== BENEFITS ===
+
+, a supportive team, and a role where you can thrive while doing what you love, we’re here to help you take the next
+step with confidence. Join us—and discover what it means to be genuinely valued in your career. Generous
+
+=== BENEFITS ===
+
+package for qualified employees includes: • Health insurance (medical, dental, vision, and life) • Employer-matched 401K
+plan • Paid time off • Paid holidays • Profit sharing Location: Onsite in Hillsboro, Oregon, 3–4 days/week Job #: 2378
+Job Type and Estimated Duration: W2/Contract, 40 hours/week, Expected duration is 18-months, Starts Immediately Rate:
+$56–$62/hour At Team Red Dog, we are committed to providing equal opportunities to everyone, regardless of race,
+ethnicity, gender, age, religion, sexual orientation, disability, or any other characteristic. If you need accommodation
+during the recruitment process, reach out to hr@teamreddog.com, and we will work to ensure an accessible experience. We
+strictly adhere to federal, state, and local laws to maintain a workplace free from discrimination and harassment. We
+offer competitive compensation aligned with U.S. industry standards, and our final offer will reflect the candidate’s
+location, job-specific skills, experience, and knowledge. • All applicants must be authorized to work in the U.S.
+without the need for sponsorship. • Team Red Dog is an E-Verify employer. • Employment is contingent upon the successful
+completion of a reference and background check. • Please no solicitations from C2C or recruiting firms.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Principal Firmware Engineer ESTIMATED: $190,141 per year ? Microsoft
+Hillsboro, Oregon, 97104 Senior Firmware Engineer ESTIMATED: $228,686 per year ? Microsoft Corporation Hillsboro,
+Oregon, 97124 Senior Firmware Engineer ESTIMATED: $221,355 per year ? Microsoft Corporation Hillsboro, Oregon, 97124
+Senior Firmware Engineer ESTIMATED: $239,947 per year ? Microsoft Corporation Hillsboro, Oregon, 97124 Principal
+Firmware Security Engineer ESTIMATED: $228,574 per year ? Microsoft Corporation Hillsboro, Oregon, 97124 Popular
+searches Aerospace engineering Beaverton, OR Back to last search ❮ back to last search Receive similar jobs by email No
+thanks, take me to the job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job Team Red Dog Hillsboro, Oregon, 97003 $56–$62/hour NEW
+
+=== APPLY ===
+
+for this job Team Red Dog is seeking a talented Firmware Engineer to join our Global Tech is client’s high performance
+team, located in Hillsboro, Oregon . This hybrid role is perfect for candidates who thrive on solving complex, low-level
+software challenges, designing and maintaining kernel components, and driving hardware-software integration across
+multiple platforms. If you have a passion for Linux kernel development and enjoy working on performance-critical
+systems, this opportunity is made for you. Top Required Skills (Must Haves): Linux Driver Development: Design,
+implement, and debug device drivers for a range of hardware devices to ensure seamless integration with the Linux
+kernel. Linux Kernel Development: Develop, enhance, and maintain Linux kernel components to support new hardware
+features, improve system performance, and maintain reliability. Low-Level Debug and Triage: Troubleshoot and resolve
+kernel and driver issues, including performance bottlenecks, hardware compatibility problems, and system crashes.
+Opportunity Overview: This role offers the chance to work on cutting-edge systems where your contributions directly
+impact system stability, hardware functionality, and performance. You’ll be part of a highly skilled team focused on
+Linux kernel innovation, with the ability to work on diverse platforms and complex hardware-software integration
+projects. How you will make an impact: Develop, enhance, and maintain Linux kernel components. Design, implement, and
+debug device drivers for various hardware devices. Troubleshoot and resolve kernel and driver issues including hardware
+compatibility and performance bottlenecks. Support production systems by monitoring kernel and driver health and
+implementing necessary fixes. Collaborate with cross-functional teams to ensure seamless integration of software and
+hardware. The expertise you bring: Bachelor’s degree in Computer Science, Software Engineering, or a related field. 5–7
+years of experience in Linux kernel development and device driver programming (C/C++). Deep understanding of OS
+internals, hardware-software interaction, and low-level debugging. Proficiency with kernel build systems, version
+control (git), and open-source workflows. Familiarity with the full software development lifecycle. Excellent verbal and
+written communication skills. Ability to work independently and manage priorities in a fast-paced environment. What
+makes a candidate highly successful in this role: Strong experience in Linux kernel development and device driver
+programming. Ability to analyze and resolve complex system issues, including kernel panics and hardware faults.
+Exceptional problem-solving skills with attention to performance optimization and system reliability. Ability to
+collaborate effectively with technical teams while maintaining independent ownership of critical projects. Why Work with
+Team Red Dog? At Team Red Dog, people are at the heart of everything we do. Our commitment to personalized service and
+our deep experience in matching talented professionals with meaningful roles at some of the world’s most inspiring
+companies is what sets us apart. We take the time to understand your unique skills, strengths, and passions—because we
+believe your career should reflect who you are. Whether you're looking to grow, pivot, or simply find a place where your
+work truly matters, we offer opportunities that empower you to make a positive impact. With excellent
+
+=== BENEFITS ===
+
+, a supportive team, and a role where you can thrive while doing what you love, we’re here to help you take the next
+step with confidence. Join us—and discover what it means to be genuinely valued in your career. Generous
+
+=== BENEFITS ===
+
+package for qualified employees includes: • Health insurance (me...

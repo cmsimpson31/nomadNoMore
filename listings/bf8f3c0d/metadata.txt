@@ -1,0 +1,4 @@
+URL: https://jooble.org/SearchResult?closedJob=True&loc=4&rgns=Keizer%2C%20OR&ukw=dentist%20-%20friday%20and%20saturday%20schedule
+Scraped: 2025-10-25 21:37:56
+Content Length: 10003 characters
+Folder UID: bf8f3c0d

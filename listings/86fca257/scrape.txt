@@ -1,0 +1,78 @@
+Source URL: https://www.adzuna.com/details/5462449879?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-25 21:25:19
+Content Length: 6114 characters
+================================================================================
+
+Design Verification Engineer ❮ back to last search Apple Beaverton, Oregon $138,172 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job In this role, you will be responsible for ensuring bug-free first silicon for part of the SoC / IP and are
+encouraged to develop detailed test and coverage plans based on the micro-architecture You are responsible for
+developing verification methodology suitable for the IP, ensuring a scalable and portable environment. You will get to
+develop verification environment, including all the respective components such as stimulus, checkers, assertions,
+trackers, coverage. A mindset to break the design is highly desirable. Furthermore, you will learn to develop
+verification plans for all features under your care, implement verification plans, including design bring-up, DV
+environment bring- up, regression enabling all features under your care, and debug of the test failures. You will also
+learn to develop block, IP and SoC level test-benches track and report DV progress using a variety of metrics, including
+bugs and coverage. You will also be expected to make use of LLM and related technologies to achieve efficient execution
+and improved quality. BS degree in technical subject area with minimum 3 years of proven experience or equivalent Strong
+knowledge of OOP, SystemVerilog and UVM Strong knowledge in developing scalable and portable test-benches Proven
+experience with verification methodologies and tools such as simulators, waveform viewer, build and run automation,
+coverage collection, gate level simulations Some working experience using LLMs for efficiency and quality Experience
+with power-aware (UPF) or similar verification methodology Knowledge of one of the scripting languages such as Python,
+Perl, TCL Some experience with serial protocols such as PCIe or USB, parallel protocol such as DDR is a plus but not
+required Knowledge of formal verification methodology is a plus but not required Knowledge of emulation for verification
+technologies is a plus but not required
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job $138,172 National average $87,543 IT Jobs average $128,289
+Oregon average $92,188 Salaries The number of jobs in each salary range for all: Receive similar jobs by email By
+creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use. Similar jobs Design Verification Engineer
+ESTIMATED: $94,841 per year ? Verilab Portland, Oregon Design Verification Engineer ESTIMATED: $160,737 per year ? Apple
+Beaverton, Oregon CPU Design Verification Engineer ESTIMATED: $134,127 per year ? Apple Beaverton, Oregon Principal
+Design Verification Engineer ESTIMATED: $345,006 per year ? Microsoft Corporation Hillsboro, Oregon, 97124 SoC Design
+Verification Engineer ESTIMATED: $176,337 per year ? Intel Hillsboro, Oregon, 97124 Popular searches Digital design
+engineer Beaverton, OR Back to last search ❮ back to last search Receive similar jobs by email No thanks, take me to the
+job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job Apple Beaverton, Oregon $138,172 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job In this role, you will be responsible for ensuring bug-free first silicon for part of the SoC / IP and are
+encouraged to develop detailed test and coverage plans based on the micro-architecture You are responsible for
+developing verification methodology suitable for the IP, ensuring a scalable and portable environment. You will get to
+develop verification environment, including all the respective components such as stimulus, checkers, assertions,
+trackers, coverage. A mindset to break the design is highly desirable. Furthermore, you will learn to develop
+verification plans for all features under your care, implement verification plans, including design bring-up, DV
+environment bring- up, regression enabling all features under your care, and debug of the test failures. You will also
+learn to develop block, IP and SoC level test-benches track and report DV progress using a variety of metrics, including
+bugs and coverage. You will also be expected to make use of LLM and related technologies to achieve efficient execution
+and improved quality. BS degree in technical subject area with minimum 3 years of proven experience or equivalent Strong
+knowledge of OOP, SystemVerilog and UVM Strong knowledge in developing scalable and portable test-benches Proven
+experience with verification methodologies and tools such as simulators, waveform viewer, build and run automation,
+coverage collection, gate level simulations Some working experience using LLMs for efficiency and quality Experience
+with power-aware (UPF) or similar verification methodology Knowledge of one of the scripting languages such as Python,
+Perl, TCL Some experience with serial protocols such as PCIe or USB, parallel protocol such as DDR is a plus but not
+required Knowledge of formal verification methodology is a plus but not required Knowledge of emulation for verification
+technologies is a plus but not required
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job $138,172 National average $87,543 IT Jobs average $128,289
+Oregon average $92,188 Salaries The number of jobs in each salary range for all: Receive similar jobs by email By
+creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use. Similar jobs Design Verification Engineer
+ESTIMATED: $94,841 per year ? Verilab Portland, Oregon Design Verification Engineer ESTIMATED: $160,737 per year ? Apple
+Beaverton, Oregon CPU Design Verification Engineer ESTIMATED: $134,127 per year ? Apple Beaverton, Oregon Principal
+Design Verification Engineer ESTIMATED: $345,006 per year ? Microsoft Corporation Hillsboro, Oregon, 97124 SoC Design
+Verification Engineer ESTIMATED: $176,337 per year ? Intel Hillsboro, Oregon, 97124 Popular searches Digital design
+engineer Beaverton, OR Back to last search ❮ back to last search Receive similar jobs by email No thanks, take me to the
+job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job

@@ -1,0 +1,136 @@
+Source URL: https://www.adzuna.com/details/5464054731?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-25 15:50:46
+Content Length: 10003 characters
+================================================================================
+
+Principal Database Administrator, Healthcare *Virtual* ❮ back to last search Providence Beaverton, Oregon $104,055 per
+year - estimated ? Full time NEW REMOTE
+
+=== APPLY ===
+
+for this
+
+=== JOB DESCRIPTION ===
+
+Principal Database Administrator, Healthcare The Principal Database Administrator works with their team to proactively
+manage database availability and performance to meet business needs by installing, configuring, monitoring and tuning
+enterprises databases. Provides expert guidance in tool, methodologies, standards and best practices. The position
+requires 24/7 on-call support on a rotational bases. Providence Health Plan caregivers are not simply valued – they’re
+invaluable. Join our team at Providence Health Plan Partners and thrive in our culture of patient-focused, whole-person
+care built on understanding, commitment, and mutual respect. Your voice matters here, because we know that to inspire
+and retain the best people, we must empower them. Providence Health Plan supports 100% virtual work for residents
+located in the following areas: Washington Oregon California Required
+
+=== QUALIFICATIONS ===
+
+: Bachelor’s Degree -OR- a combination of equivalent education and experience Coursework/Training: Training in
+relational database management system (RDBMS) administration and a standard SQL language such as T-SQL, PL/SQL, or
+similar 7 or more years of industry related experience. Industry related means Information Services, Computer Science,
+Software Engineering, Database Development, Database Administration, etc 3 or more years of experience in RDBMS
+administration in a 24x7 enterprise environment as a senior member of the team 3 or more years of experience providing
+technical and/or work process guidance and direction to team members 3 or more years of experience in architecting
+database solutions for vendor applications, internally developed application for a variety of database platforms
+including SQL Server, MySQL or Oracle 3 or more years of experience in supporting Microsoft Windows Clustering with SQL
+Server Always ON Availability Groups Preferred
+
+=== QUALIFICATIONS ===
+
+: Upon hire: Certifications Demonstrated advanced experience of Windows and/or Unix Server environments including
+configuration of ODBC, and JDBC connections Experience in large databases, supporting OLTP applications, Replication and
+log shipping technologies Demonstrated experience in virtual volumes (vVols), SAN/NAS storage systems and related
+technologies Experience with Cloud Database technologies such as AWS or Microsoft Azure Performance Tuning &
+Optimization – Ability to monitor, troubleshoot, and enhance database performance System Integration – Experience
+integrating databases with healthcare applications like Epic[Adams, Cedric] Facets Access Control & Encryption –
+Managing user permissions and securing sensitive patient data Audit & Monitoring – Ensuring data integrity and
+traceability through regular audits Data Modeling & Forecasting – Supporting clinical and operational decision-making
+through data insights Problem-Solving – Diagnosing and resolving complex database issues efficiently Stakeholder
+Engagement – Translating technical concepts for non-technical audiences, including executive leadership Team Leadership
+& Mentoring – Guiding junior DBAs and fostering collaboration across IT and clinical teams Project Management – Leading
+database-related initiatives and aligning them with organizational goals Salary Range by Location: California: Humboldt:
+Min: $63.50, Max: $100.26 California: All Northern California - Except Humboldt: Min: $71.25, Max: $112.48 California:
+Southern California: Min: $63.50, Max: $100.26 Oregon: Non-Portland Service Area: Min: $56.79, Max: $89.66 Oregon:
+Portland Service Area: Min: $60.92, Max: $96.18 Washington: Western: Min: $63.50, Max: $100.26 Washington: Southwest -
+Olympia, Centralia: Min: $60.92, Max: $96.18 Washington: Clark County: Min: $60.92, Max: $96.18 Washington: Eastern:
+Min: $54.21, Max: $85.59 Washington: Southeastern: Min: $56.79, Max: $89.66 Why Join Providence? Our best-in-class
+
+=== BENEFITS ===
+
+are uniquely designed to support you and your family in staying well, growing professionally, and achieving financial
+security. We take care of you, so you can focus on delivering our Mission of caring for everyone, especially the most
+vulnerable in our communities.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Senior Database Administrator ESTIMATED: $78,487 per year ? Smarsh
+Portland, Oregon Senior Database Administrator Job ID 2025-9647 ESTIMATED: $94,380 per year ? WebMD Portland, Oregon
+Senior Database Administrator (Hybrid Work Options) ESTIMATED: $78,987 per year ? CDM Smith Portland, Oregon, 97240
+Senior Database Administrator (Hybrid Work Options) ESTIMATED: $75,581 per year ? CDM Smith Hillsboro, Oregon, 97124
+Senior Database Administrator (Hybrid Work Options) ESTIMATED: $80,871 per year ? CDM Smith Vancouver, Washington, 98661
+Popular searches Virtual Virtual in Beaverton, OR Beaverton, OR Back to last search ❮ back to last search Receive
+similar jobs by email No thanks, take me to the job By creating an alert, you agree to our T&Cs and Privacy Notice , and
+Cookie Use.
+
+=== APPLY ===
+
+for this job Providence Beaverton, Oregon $104,055 per year - estimated ? Full time NEW REMOTE
+
+=== APPLY ===
+
+for this
+
+=== JOB DESCRIPTION ===
+
+Principal Database Administrator, Healthcare The Principal Database Administrator works with their team to proactively
+manage database availability and performance to meet business needs by installing, configuring, monitoring and tuning
+enterprises databases. Provides expert guidance in tool, methodologies, standards and best practices. The position
+requires 24/7 on-call support on a rotational bases. Providence Health Plan caregivers are not simply valued – they’re
+invaluable. Join our team at Providence Health Plan Partners and thrive in our culture of patient-focused, whole-person
+care built on understanding, commitment, and mutual respect. Your voice matters here, because we know that to inspire
+and retain the best people, we must empower them. Providence Health Plan supports 100% virtual work for residents
+located in the following areas: Washington Oregon California Required
+
+=== QUALIFICATIONS ===
+
+: Bachelor’s Degree -OR- a combination of equivalent education and experience Coursework/Training: Training in
+relational database management system (RDBMS) administration and a standard SQL language such as T-SQL, PL/SQL, or
+similar 7 or more years of industry related experience. Industry related means Information Services, Computer Science,
+Software Engineering, Database Development, Database Administration, etc 3 or more years of experience in RDBMS
+administration in a 24x7 enterprise environment as a senior member of the team 3 or more years of experience providing
+technical and/or work process guidance and direction to team members 3 or more years of experience in architecting
+database solutions for vendor applications, internally developed application for a variety of database platforms
+including SQL Server, MySQL or Oracle 3 or more years of experience in supporting Microsoft Windows Clustering with SQL
+Server Always ON Availability Groups Preferred
+
+=== QUALIFICATIONS ===
+
+: Upon hire: Certifications Demonstrated advanced experience of Windows and/or Unix Server environments including
+configuration of ODBC, and JDBC connections Experience in large databases, supporting OLTP applications, Replication and
+log shipping technologies Demonstrated experience in virtual volumes (vVols), SAN/NAS storage systems and related
+technologies Experience with Cloud Database technologies such as AWS or Microsoft Azure Performance Tuning &
+Optimization – Ability to monitor, troubleshoot, and enhance database performance System Integration – Experience
+integrating databases with healthcare applications like Epic[Adams, Cedric] Facets Access Control & Encryption –
+Managing user permissions and securing sensitive patient data Audit & Monitoring – Ensuring data integrity and
+traceability through regular audits Data Modeling & Forecasting – Supporting clinical and operational decision-making
+through data insights Problem-Solving – Diagnosing and resolving complex database issues efficiently Stakeholder
+Engagement – Translating technical concepts for non-technical audiences, including executive leadership Team Leadership
+& Mentoring – Guiding junior DBAs and fostering collaboration across IT and clinical teams Project Management – Leading
+database-related initiatives and aligning them with organizational goals Salary Range by Location: California: Humboldt:
+Min: $63.50, Max: $100.26 California: All Northern California - Except Humboldt: Min: $71.25, Max: $112.48 California:
+Southern California: Min: $63.50, Max: $100.26 Oregon: Non-Portland Service Area: Min: $56.79, Max: $89.66 Oregon:
+Portland Service Area: Min: $60.92, Max: $96.18 Washington: Western: Min: $63.50, Max: $100.26 Washington: Southwest -
+Olympia, Centralia: Min: $60.92, Max: $96.18 Washington: Clark County: Min: $60.92, Max: $96.18 Washington: Eastern:
+Min: $54.21, Max: $85.59 Washington: Southeastern: Min: $56.79, Max: $89.66 Why Join Providence? Our best-in-class
+
+=== BENEFITS ===
+
+are uniquely designed to support you and your family in staying well, growing professionally, and achieving financial
+security. We take care of you, so you can focus on delivering our Mission of caring for everyone, especially the most
+vulnerable in our communities.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Senior Database Adm...

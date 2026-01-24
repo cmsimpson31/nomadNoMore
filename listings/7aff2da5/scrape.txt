@@ -1,0 +1,169 @@
+Source URL: https://www.adzuna.com/details/5467284800?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-28 14:17:37
+Content Length: 9804 characters
+================================================================================
+
+Bioinformatician ❮ back to last search e184 Portland, Oregon $77,351 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job Job DescriptionJob Description About us e184 is a biotechnology research company advancing in vitro
+gametogenesis to transform reproductive medicine. We're developing integrated platforms that combine cellular
+reprogramming, machine learning-guided optimization, multi-omics analysis, and automated experimental workflows to
+enable gamete development for individuals facing reproductive challenges. We're assembling interdisciplinary teams
+across cell and molecular engineering, synthetic biology, epigenetic editing, bioinformatics and computational biology
+to tackle one of biology's most impactful problems - returning the fundamental right to procreate. Role overview We are
+seeking an expert Bioinformatician to lead computational analysis for our cellular reprogramming research program. This
+position will support critical objectives in high-throughput screening analysis, single-cell multi-omics, and predictive
+modeling for transcription factor-mediated cell fate conversion, working directly with the experimental team to guide
+screening strategies. Primary
+
+=== RESPONSIBILITIES ===
+
+Build and maintain version-controlled repositories harmonizing publicly available datasets (scRNA-seq, bulk RNA-seq,
+ChIP-seq, CUT&RUN, ATAC-seq) Establish and manage AWS cloud computing infrastructure from scratch for large-scale data
+processing Analyze single-cell and single-nucleus RNA-seq/ATAC-seq data from raw reads through biological interpretation
+Process and analyze barcoded screening datasets from CRISPRa/i and other libraries for factor identification Perform
+trajectory inference, RNA velocity, and gene regulatory network analysis for cellular state transitions Contribute to
+developing predictive models for transcription factor combinations using multi-omics integration Create automated
+analysis pipelines and quality control frameworks for high-throughput experimentsBuild data visualization and reporting
+systems for cross-functional collaboration Analyze Perturb-seq and pooled screening data with barcode deconvolution
+Required
+
+=== QUALIFICATIONS ===
+
+PhD in Bioinformatics, Computational Biology, or other quantitative field with 3+ years relevant experience Demonstrated
+expertise analyzing scRNA-seq and scATAC-seq from raw reads (FASTQ to biological interpretation) Proven experience
+building and maintaining version-controlled multi-dataset repositories Strong proficiency in R and Python with
+experience in single-cell analysis frameworks (Seurat, Scanpy) Hands-on experience establishing AWS cloud computing
+environments from scratch Experience building automated analysis pipelines using workflow management systems (Nextflow,
+Snakemake) Expertise with trajectory inference tools (Monocle, RNA velocity) and gene regulatory network analysis
+(SCENIC, CellOracle) Experience with Perturb-seq analysis and pooled screening data deconvolution Familiarity with
+multiple scRNA-seq platforms beyond 10X Preferred
+
+=== QUALIFICATIONS ===
+
+Track record of novel computational method development Experience with chromatin accessibility analysis and
+transcription factor motif enrichment methods Background in predictive modeling for cellular reprogramming applications
+What we offer Competitive compensation, equity participation, and comprehensive
+
+=== BENEFITS ===
+
+Collaborative and supportive culture with mission-driven colleagues working on high-impact cellular engineering
+challenges Opportunity to build pioneering technology platform with high therapeutic potential Disclaimer The above
+
+=== JOB DESCRIPTION ===
+
+is intended to describe the general nature and level of work being performed by individuals assigned to this position.
+It is not intended to be an exhaustive list of all duties,
+
+=== RESPONSIBILITIES ===
+
+, and skills required.
+
+=== RESPONSIBILITIES ===
+
+and duties may change or be adjusted to meet the needs of the company, and additional duties may be assigned as
+necessary. The
+
+=== JOB DESCRIPTION ===
+
+is subject to change at any time at the discretion of e184. We may use artificial intelligence (AI) tools to support
+parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools
+assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If
+you would like more information about how your data is processed, please
+
+=== CONTACT ===
+
+us.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average Scientific & QA Jobs average Oregon average
+Salaries The number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree
+to our T&Cs and Privacy Notice , and Cookie Use. Similar jobs Bioinformatician ESTIMATED: $100,270 per year ? e184
+Portland, Oregon , 97201 Popular searches Portland, OR Back to last search ❮ back to last search Receive similar jobs by
+email No thanks, take me to the job By creating an alert, you agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job e184 Portland, Oregon $77,351 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job Job DescriptionJob Description About us e184 is a biotechnology research company advancing in vitro
+gametogenesis to transform reproductive medicine. We're developing integrated platforms that combine cellular
+reprogramming, machine learning-guided optimization, multi-omics analysis, and automated experimental workflows to
+enable gamete development for individuals facing reproductive challenges. We're assembling interdisciplinary teams
+across cell and molecular engineering, synthetic biology, epigenetic editing, bioinformatics and computational biology
+to tackle one of biology's most impactful problems - returning the fundamental right to procreate. Role overview We are
+seeking an expert Bioinformatician to lead computational analysis for our cellular reprogramming research program. This
+position will support critical objectives in high-throughput screening analysis, single-cell multi-omics, and predictive
+modeling for transcription factor-mediated cell fate conversion, working directly with the experimental team to guide
+screening strategies. Primary
+
+=== RESPONSIBILITIES ===
+
+Build and maintain version-controlled repositories harmonizing publicly available datasets (scRNA-seq, bulk RNA-seq,
+ChIP-seq, CUT&RUN, ATAC-seq) Establish and manage AWS cloud computing infrastructure from scratch for large-scale data
+processing Analyze single-cell and single-nucleus RNA-seq/ATAC-seq data from raw reads through biological interpretation
+Process and analyze barcoded screening datasets from CRISPRa/i and other libraries for factor identification Perform
+trajectory inference, RNA velocity, and gene regulatory network analysis for cellular state transitions Contribute to
+developing predictive models for transcription factor combinations using multi-omics integration Create automated
+analysis pipelines and quality control frameworks for high-throughput experimentsBuild data visualization and reporting
+systems for cross-functional collaboration Analyze Perturb-seq and pooled screening data with barcode deconvolution
+Required
+
+=== QUALIFICATIONS ===
+
+PhD in Bioinformatics, Computational Biology, or other quantitative field with 3+ years relevant experience Demonstrated
+expertise analyzing scRNA-seq and scATAC-seq from raw reads (FASTQ to biological interpretation) Proven experience
+building and maintaining version-controlled multi-dataset repositories Strong proficiency in R and Python with
+experience in single-cell analysis frameworks (Seurat, Scanpy) Hands-on experience establishing AWS cloud computing
+environments from scratch Experience building automated analysis pipelines using workflow management systems (Nextflow,
+Snakemake) Expertise with trajectory inference tools (Monocle, RNA velocity) and gene regulatory network analysis
+(SCENIC, CellOracle) Experience with Perturb-seq analysis and pooled screening data deconvolution Familiarity with
+multiple scRNA-seq platforms beyond 10X Preferred
+
+=== QUALIFICATIONS ===
+
+Track record of novel computational method development Experience with chromatin accessibility analysis and
+transcription factor motif enrichment methods Background in predictive modeling for cellular reprogramming applications
+What we offer Competitive compensation, equity participation, and comprehensive
+
+=== BENEFITS ===
+
+Collaborative and supportive culture with mission-driven colleagues working on high-impact cellular engineering
+challenges Opportunity to build pioneering technology platform with high therapeutic potential Disclaimer The above
+
+=== JOB DESCRIPTION ===
+
+is intended to describe the general nature and level of work being performed by individuals assigned to this position.
+It is not intended to be an exhaustive list of all duties,
+
+=== RESPONSIBILITIES ===
+
+, and skills required.
+
+=== RESPONSIBILITIES ===
+
+and duties may change or be adjusted to meet the needs of the company, and additional duties may be assigned as
+necessary. The
+
+=== JOB DESCRIPTION ===
+
+is subject to change at any time at the discretion of e184. We may use artificial intelligence (AI) tools to support
+parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools
+assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If
+you would like more information about how your data is processed, please
+
+=== CONTACT ===
+
+us.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average Scientific & QA Jobs average Oregon average
+Salaries The number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree
+to our T&Cs and Privacy Notice , and Cookie Use. Similar jobs Bioinformatician ESTIMATED: $100,270 per year ? e184
+Portland, Oregon , 97201

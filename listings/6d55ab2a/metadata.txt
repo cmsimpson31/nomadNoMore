@@ -1,0 +1,4 @@
+URL: https://dasher.doordash.com/en-us?campaign=Portland&rx_c=amp_1761336553526&rx_campaign=reach113&rx_ch=jobp4p&rx_cid=1028&rx_group=525768&rx_id=e8d8211d-905a-11f0-8a9e-cd2bc1d29873&rx_job=notier-dddc-heisson-wa-98622-20250913&rx_medium=cpc&rx_r=cpa&rx_source=reach-jobget&rx_ts=20251028T130755Z&rx_vp=cpc&utm_campaign=dx_us_jb_rc_re_acq_91xxxx_11111_%2B_Portland_91&utm_content=recruitics&utm_medium=reach&utm_source=recruitics&utm_term=default&click_id=817c3592-87de-47d5-ba1a-fd08af44a971&subid=jobget&ts=1761676244&rx_p=817c3592-87de-47d5-ba1a-fd08af44a971&rx_viewer=1c03ff77b42c11f0a749738549db2dd7860c835f4fcc406192733d19a5ed97a8
+Scraped: 2025-10-28 11:30:50
+Content Length: 5079 characters
+Folder UID: 6d55ab2a

@@ -1,0 +1,141 @@
+Source URL: https://www.adzuna.com/details/5459927838?se=sNFsHTay8BGrA4crpEIj3A&utm_medium=api&utm_source=06b80e21&v=28B48C408DF129833D163469234D8D5B27E66A77
+Scraped at: 2025-10-25 23:42:26
+Content Length: 9230 characters
+================================================================================
+
+Senior Engineer, Cloud - Azure/Terraform/Ansible/Automation - Remote ❮ back to last search Molina Healthcare Vancouver,
+Washington, 98661 $103,210 per year - estimated ? REMOTE
+
+=== APPLY ===
+
+for this job **
+
+=== JOB DESCRIPTION ===
+
+** **Job Summary** The Sr Engineer, Cloud assists IT colleagues and partners to develop, migrate and deploy key cloud
+initiatives in a dynamic environment, while also ensure stability and functionality
+
+=== REQUIREMENTS ===
+
+from business customers are met. **Knowledge/Skills/Abilities** - Supports the planning, configuration, and operation of
+Molina cloud infrastructure migration and services. - Works to configure and support workloads in the cloud, automates
+cloud infrastructure maintenance, and builds new operational monitoring capabilities. - Provides troubleshooting support
+and identifies root causes for issues escalated by the NOC team. - Develops and maintains tutorials and training
+resources.. **Job
+
+=== QUALIFICATIONS ===
+
+** **Required Education** Bachelor's degree in computer science, computer information systems, or equivalent experience
+**Required Experience** - 5 or more years of IT implementation experience - 3 years or more of hands-on experience with
+using, configuring, implementing, and troubleshooting network infrastructure connecting to Azure Public Cloud Provider,
+including a deep understanding of and experience with: o Cloud Infrastructure (VNETs, subnets, Network Security Group,
+route tables, ACLs); authentication policies, DNS, cloud storage and domain management - Full-stack knowledge of IT
+infrastructure (applications, databases, operating systems, hypervisors, IP networks, storage networks, cloud platforms,
+backup networks and media - Experience with Azure Stack - Knowledge in integrating Azure with on-prem services like AD,
+DNS, Firewalls, and load balancers with proper integration patterns and architectures - Experience with Cloud
+Infrastructure Security, Zero Trust, IAM, Networking, Data Security and leveraging the right solutions in these areas is
+required - Experience with API integration, automation, configuration management, monitoring, ensuring security and
+compliance are thorough in all cloud services implementation - Experience in Agile methodologies, DevOps model and
+Infrastructure as Code (IaC) processes and to support CI/CD initiatives is required - Experience in working with
+industry regulations, standards, and frameworks like NIST, PCI, SOX, HIPAA, GDPR - Requires working knowledge of
+Microsoft technology stack and SQL Server database, including but not limited to high availability, disaster recovery,
+security, compliance, performance consideration, and cost management. - Ability to provide both detailed information as
+well as summaries to management and IT groups. - Experience in deploying the following: terraform, YAML, ARM template,
+Power Shell, Azure CLI, git/github, Azure DevOps CI/CD, SQL PaaS & Managed Instances, Azure Kubernetes Services, ASE,
+IaaS compute, network, and storage - Familiar with Azure data analytics platform deployment such as deploying
+infrastructure for Azure Data Bricks, Azure Data Lakes and Data Factories **Preferred License, Certification,
+Association** Azure Administrator and other Azure certifications preferred To all current Molina employees: If you are
+interested in applying for this position, please
+
+=== APPLY ===
+
+through the intranet job listing. Molina Healthcare offers a competitive
+
+=== BENEFITS ===
+
+and compensation package. Molina Healthcare is an Equal Opportunity Employer (EOE) M/F/D/V. Pay Range: $80,412 -
+$188,164 / ANNUAL *Actual compensation may vary from posting based on geographic location, work experience, education
+and/or skill level.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Washington average Salaries
+The number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our
+T&Cs and Privacy Notice , and Cookie Use. Similar jobs Senior Engineer, Cloud - Azure Architecture - Remote ESTIMATED:
+$171,722 per year ? Molina Healthcare Vancouver, Washington, 98661 Senior Cloud Engineer ESTIMATED: $160,238 per year ?
+Fisher Careers Camas, Washington Work From Home ESTIMATED: $44,956 per year ? Remote Jobs Brush Prairie, Washington Work
+From Home ESTIMATED: $47,826 per year ? Remote Jobs Ridgefield, Washington Work From Home ESTIMATED: $45,913 per year ?
+Remote Jobs Woodland, Washington Popular searches Azure Salmon Creek, WA Back to last search ❮ back to last search
+Receive similar jobs by email No thanks, take me to the job By creating an alert, you agree to our T&Cs and Privacy
+Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job Molina Healthcare Vancouver, Washington, 98661 $103,210 per year - estimated ? REMOTE
+
+=== APPLY ===
+
+for this job **
+
+=== JOB DESCRIPTION ===
+
+** **Job Summary** The Sr Engineer, Cloud assists IT colleagues and partners to develop, migrate and deploy key cloud
+initiatives in a dynamic environment, while also ensure stability and functionality
+
+=== REQUIREMENTS ===
+
+from business customers are met. **Knowledge/Skills/Abilities** - Supports the planning, configuration, and operation of
+Molina cloud infrastructure migration and services. - Works to configure and support workloads in the cloud, automates
+cloud infrastructure maintenance, and builds new operational monitoring capabilities. - Provides troubleshooting support
+and identifies root causes for issues escalated by the NOC team. - Develops and maintains tutorials and training
+resources.. **Job
+
+=== QUALIFICATIONS ===
+
+** **Required Education** Bachelor's degree in computer science, computer information systems, or equivalent experience
+**Required Experience** - 5 or more years of IT implementation experience - 3 years or more of hands-on experience with
+using, configuring, implementing, and troubleshooting network infrastructure connecting to Azure Public Cloud Provider,
+including a deep understanding of and experience with: o Cloud Infrastructure (VNETs, subnets, Network Security Group,
+route tables, ACLs); authentication policies, DNS, cloud storage and domain management - Full-stack knowledge of IT
+infrastructure (applications, databases, operating systems, hypervisors, IP networks, storage networks, cloud platforms,
+backup networks and media - Experience with Azure Stack - Knowledge in integrating Azure with on-prem services like AD,
+DNS, Firewalls, and load balancers with proper integration patterns and architectures - Experience with Cloud
+Infrastructure Security, Zero Trust, IAM, Networking, Data Security and leveraging the right solutions in these areas is
+required - Experience with API integration, automation, configuration management, monitoring, ensuring security and
+compliance are thorough in all cloud services implementation - Experience in Agile methodologies, DevOps model and
+Infrastructure as Code (IaC) processes and to support CI/CD initiatives is required - Experience in working with
+industry regulations, standards, and frameworks like NIST, PCI, SOX, HIPAA, GDPR - Requires working knowledge of
+Microsoft technology stack and SQL Server database, including but not limited to high availability, disaster recovery,
+security, compliance, performance consideration, and cost management. - Ability to provide both detailed information as
+well as summaries to management and IT groups. - Experience in deploying the following: terraform, YAML, ARM template,
+Power Shell, Azure CLI, git/github, Azure DevOps CI/CD, SQL PaaS & Managed Instances, Azure Kubernetes Services, ASE,
+IaaS compute, network, and storage - Familiar with Azure data analytics platform deployment such as deploying
+infrastructure for Azure Data Bricks, Azure Data Lakes and Data Factories **Preferred License, Certification,
+Association** Azure Administrator and other Azure certifications preferred To all current Molina employees: If you are
+interested in applying for this position, please
+
+=== APPLY ===
+
+through the intranet job listing. Molina Healthcare offers a competitive
+
+=== BENEFITS ===
+
+and compensation package. Molina Healthcare is an Equal Opportunity Employer (EOE) M/F/D/V. Pay Range: $80,412 -
+$188,164 / ANNUAL *Actual compensation may vary from posting based on geographic location, work experience, education
+and/or skill level.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Washington average Salaries
+The number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our
+T&Cs and Privacy Notice , and Cookie Use. Similar jobs Senior Engineer, Cloud - Azure Architecture - Remote ESTIMATED:
+$171,722 per year ? Molina Healthcare Vancouver, Washington, 98661 Senior Cloud Engineer ESTIMATED: $160,238 per year ?
+Fisher Careers Camas, Washington Work From Home ESTIMATED: $44,956 per year ? Remote Jobs Brush Prairie, Washington Work
+From Home ESTIMATED: $47,826 per year ? Remote Jobs Ridgefield, Washington Work From Home ESTIMATED: $45,913 per year ?
+Remote Jobs Woodland, Washington Popular searches Azure Salmon Creek, WA Back to last search ❮ back to last search
+Receive similar jobs by email No thanks, take me to the job By creating an alert, you agree to our T&Cs and Privacy
+Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job

@@ -1,0 +1,124 @@
+Source URL: https://www.adzuna.com/details/5459422471?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-26 00:25:11
+Content Length: 10003 characters
+================================================================================
+
+Data Engineer (Portland) ❮ back to last search AgeRight Portland , Oregon, 97204 $96,962 per year - estimated ?
+
+=== APPLY ===
+
+for this job Data Engineer JOIN AN OUTSTANDING TEAM! Whats your wish list for the perfect job? Maybe its to make a
+positive impact in the world, or to grow your career in healthcare. Maybe working with a supportive team is top
+priority, or to feel respected and valued . Age Right Care Management Solutions is at the forefront of revolutionizing
+population health management through cutting-edge technology. Our mission is to enhance health outcomes, improve care
+coordination, and drive efficiencies in healthcare systems across all settings. As the Data Engineer, you will play a
+critical role in expanding, optimizing, and maintaining our data architecture and data pipelines across the enterprise.
+This position is responsible for ensuring efficient data flow, collection, organization, and integration from both
+internal and external sources. The Data Engineer will support software developers, database architects, analysts, and
+business teams by providing scalable infrastructure that enables accurate, timely, and accessible data while
+collaborating analysts, developers and business stakeholders. This is a Portland, OR based position and requires
+in-office work. Job
+
+=== RESPONSIBILITIES ===
+
+: Data Pipeline Development & Optimization: Design, develop, and maintain data pipelines to move and transform data from
+diverse sources (databases, APIs, logs, files) into storage and analytical systems. Implement robust ETL/ELT processes
+to clean, normalize, and enrich data for downstream consumption. Continuously optimize pipeline performance for speed,
+reliability, and scalability. Data Integration & APIs: Design, build, and maintain system integrations to connect
+internal and external data sources. Develop and manage APIs for secure and reliable data exchange across platforms.
+Implement real-time or near-real-time data synchronization where required. Data Storage, Modeling & Transformation:
+Select appropriate storage solutions (relational, NoSQL, cloud warehouses) based on business and performance needs.
+Design and implement transformation logic to structure raw data into usable formats for reporting and analysis. Develop
+and maintain data models and schemas that align with business
+
+=== REQUIREMENTS ===
+
+. Data Quality, Security & Compliance: Establish and enforce processes for data validation, cleansing, and quality
+checks. Monitor and resolve data anomalies, discrepancies, or pipeline errors. Ensure compliance with regulations (e.g.,
+HIPAA, GDPR) and implement security best practices (encryption, access controls).
+
+=== QUALIFICATIONS ===
+
+: 3+ years of experience building and optimizing data pipelines, architectures, and large-scale datasets. Strong SQL
+skills and experience with relational databases; familiarity with NoSQL and cloud-native data stores preferred. Hands-on
+experience with Azure data technologies (Data Factory, Logic Apps, Data Lake, Azure SQL/SQL Data Warehouse). Proficiency
+in API development and integration (REST, GraphQL, JSON, XML). Experience with ETL/ELT orchestration tools (e.g.,
+Airflow, dbt, Informatica, Talend, MuleSoft). Salesforce experience preferred but not required. AgeRight Care Management
+Solutions is a part of Marquis Companies. Marquis Companies has been in business since 1989. By joining Marquis
+Companies, you are joining a family of services. From Consonus Rehab and Consonus Pharmacy to AgeRight Care at Home, and
+AgeRight Clinical Services, we have a variety of services to offer opportunities for development and growth. Our Vital
+Life Foundation allows us to take resident experiences to the next level while giving back to our staff and community at
+large. Be here. Be you. For more than 30 years, Marquis Companies and Consonus Healthcare have been serving seniors and
+welcoming staff of all backgrounds, skills, and perspectives. The Marquis family of companies offer a rich heritage of
+embracing differences and honoring individuality. Weve continued to grow in our appreciation of diversity in the
+workplace. We know it builds strength, drives innovation, and brings valuable new perspectives and energy. Were
+committed to making our workforce an even greater reflection of the people and communities we serve, and we are honored
+our employees have chosen to work at Marquis and Consonus. Everything we do as a company is driven by our mission to
+help those we serve, and each other, live the best rest of our lives. That means you being you without apology or
+compromise. We value your every uniqueness and continue to curate, nurture, and sustain an inclusive culture. Its the
+foundation of who we are and the evolution of our collective future.
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Data Engineer ESTIMATED: $66,478 per year ? Genoa Employment Solutions
+Portland, Oregon Data Engineer $110,000–$175,000 Panthalassa Portland, Oregon Project Engineer (Portland) ESTIMATED:
+$107,826 per year ? Clayco Portland , Oregon Metropolitan Area, 97204 Power System Engineer, Portland $ $180,000 -
+$220,000 Ventiva Portland, Oregon Project Engineer / Field Engineer (Portland) ESTIMATED: $96,837 per year ? Truebeck
+Construction Portland, Oregon, 97227 Popular searches Data engineer Data engineer in Portland, OR Portland, OR Back to
+last search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you
+agree to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job AgeRight Portland , Oregon, 97204 $96,962 per year - estimated ?
+
+=== APPLY ===
+
+for this job Data Engineer JOIN AN OUTSTANDING TEAM! Whats your wish list for the perfect job? Maybe its to make a
+positive impact in the world, or to grow your career in healthcare. Maybe working with a supportive team is top
+priority, or to feel respected and valued . Age Right Care Management Solutions is at the forefront of revolutionizing
+population health management through cutting-edge technology. Our mission is to enhance health outcomes, improve care
+coordination, and drive efficiencies in healthcare systems across all settings. As the Data Engineer, you will play a
+critical role in expanding, optimizing, and maintaining our data architecture and data pipelines across the enterprise.
+This position is responsible for ensuring efficient data flow, collection, organization, and integration from both
+internal and external sources. The Data Engineer will support software developers, database architects, analysts, and
+business teams by providing scalable infrastructure that enables accurate, timely, and accessible data while
+collaborating analysts, developers and business stakeholders. This is a Portland, OR based position and requires
+in-office work. Job
+
+=== RESPONSIBILITIES ===
+
+: Data Pipeline Development & Optimization: Design, develop, and maintain data pipelines to move and transform data from
+diverse sources (databases, APIs, logs, files) into storage and analytical systems. Implement robust ETL/ELT processes
+to clean, normalize, and enrich data for downstream consumption. Continuously optimize pipeline performance for speed,
+reliability, and scalability. Data Integration & APIs: Design, build, and maintain system integrations to connect
+internal and external data sources. Develop and manage APIs for secure and reliable data exchange across platforms.
+Implement real-time or near-real-time data synchronization where required. Data Storage, Modeling & Transformation:
+Select appropriate storage solutions (relational, NoSQL, cloud warehouses) based on business and performance needs.
+Design and implement transformation logic to structure raw data into usable formats for reporting and analysis. Develop
+and maintain data models and schemas that align with business
+
+=== REQUIREMENTS ===
+
+. Data Quality, Security & Compliance: Establish and enforce processes for data validation, cleansing, and quality
+checks. Monitor and resolve data anomalies, discrepancies, or pipeline errors. Ensure compliance with regulations (e.g.,
+HIPAA, GDPR) and implement security best practices (encryption, access controls).
+
+=== QUALIFICATIONS ===
+
+: 3+ years of experience building and optimizing data pipelines, architectures, and large-scale datasets. Strong SQL
+skills and experience with relational databases; familiarity with NoSQL and cloud-native data stores preferred. Hands-on
+experience with Azure data technologies (Data Factory, Logic Apps, Data Lake, Azure SQL/SQL Data Warehouse). Proficiency
+in API development and integration (REST, GraphQL, JSON, XML). Experience with ETL/ELT orchestration tools (e.g.,
+Airflow, dbt, Informatica, Talend, MuleSoft). Salesforce experience preferred but not required. AgeRight Care Management
+Solutions is a part of Marquis Companies. Marquis Companies has been in business since 1989. By joining Marquis
+Companies, you are joining a family of services. From Consonus Rehab and Consonus Pharmacy to AgeRight Care at Home, and
+AgeRight Clinical Services, we have a variety of services to offer opportunities for development and growth. Our Vital
+Life Foundation allows us to take resident experiences to the next level while giving back to our staff and community at
+large. Be here. Be you. For more than 30 years, Marquis Companies and Consonus Healthcare have been serving seniors and
+welcoming staff of all backgrounds, skills, and perspectives. The Marquis family of companies offer a rich heritage of
+embracing differences and honoring individuality. Weve continued to grow in our appreciation of diversity in the
+workplace. We know it builds strength, drives innovation, and brings valuable new perspectives and energy. Were
+committed to making our workforce an even greater reflection of the people and communities we serve, ...

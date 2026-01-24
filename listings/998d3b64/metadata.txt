@@ -1,0 +1,4 @@
+URL: https://www.jobsintrucks.com/cgi-local/driversearch.cgi?action=ViewJobDetails&TypeOfUser=browse&JobIndNum=30107920&Source=jobg8-ao-cpc&jg_clickid=158045801
+Scraped: 2025-10-25 21:33:14
+Content Length: 3087 characters
+Folder UID: 998d3b64

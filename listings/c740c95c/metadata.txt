@@ -1,0 +1,4 @@
+URL: https://jooble.org/SearchResult?closedJob=True&loc=4&rgns=Clackamas%2C%20OR&ukw=dentist%20-%20monday%20and%20saturday%20schedule
+Scraped: 2025-10-25 21:20:43
+Content Length: 10003 characters
+Folder UID: c740c95c

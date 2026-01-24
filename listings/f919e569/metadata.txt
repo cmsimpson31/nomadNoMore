@@ -1,0 +1,4 @@
+URL: https://jooble.org/SearchResult?closedJob=True&loc=4&rgns=Portland%2C%20OR&ukw=dental%20hygienist
+Scraped: 2025-10-25 21:20:34
+Content Length: 9749 characters
+Folder UID: f919e569

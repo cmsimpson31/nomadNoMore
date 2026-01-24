@@ -1,0 +1,4 @@
+URL: https://www.adzuna.com/authenticate?blcid=hCkhTe-x8BGxla0Yu4QvGw&interstitial=1&redirect_to=5464618488&v=D1A64A9D5DBD47737409551C1B4A2C8A4A1C6142&from_adp=1&aztt=eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NjE0MzAxNzEsInRzIjoiMDZiODBlMjEiLCJleHAiOjE3NjIwMzQ5NzEsInR0IjoiYXBpIiwiY2kiOiJiTnBmU08teDhCR3hsYTBZdTRRdkd3In0.UuX55SkqC9DmrB-XvGFccWdgoTSeBgjqEtakEV5oy6Q&se=
+Scraped: 2025-10-25 15:09:41
+Content Length: 205 characters
+Folder UID: d6d4b57c

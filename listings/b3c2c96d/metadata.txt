@@ -1,0 +1,4 @@
+URL: https://www.jobsintrucks.com/cgi-local/driversearch.cgi?action=ViewJobDetails&TypeOfUser=browse&JobIndNum=30099185&Source=jobg8-ao-cpc&jg_clickid=158045813
+Scraped: 2025-10-25 21:33:49
+Content Length: 3068 characters
+Folder UID: b3c2c96d

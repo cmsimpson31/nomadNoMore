@@ -1,0 +1,78 @@
+Source URL: https://www.adzuna.com/details/5465484210?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-26 13:49:06
+Content Length: 4661 characters
+================================================================================
+
+Sr. Data Engineer ❮ back to last search IT Vision Group Portland, Oregon $141,188 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job Job DescriptionJob Description Title : Sr. Data Engineer Location: Oregon Duration: 12 Months+ Roles &
+
+=== RESPONSIBILITIES ===
+
+Perform data analysis according to business needs Translate functional business
+
+=== REQUIREMENTS ===
+
+into high-level and low-level technical designs Design and implement distributed data processing pipelines using Apache
+Spark, Apache Hive, Python, and other tools and languages prevalent in a modern analytics platform Create and schedule
+workflows using Apache Airflow or similar job orchestration tooling Build utilities, functions, and frameworks to better
+enable high-volume data processing Define and build data acquisitions and consumption strategies Build and incorporate
+automated unit tests, participate in integration testing efforts Work with teams to resolve operational & performance
+issues Work with architecture/engineering leads and other teams to ensure quality solutions are implemented, and
+engineering best practices are defined and followed. Tech Stack Apache Spark Apache Spark Streaming using Apache Kafka
+Apache Hive Apache Airflow Python AWS EMR and S3 Snowflake SQL Other Tools & Technologies :: PyCharm, Jenkin, Github.
+Apache Nifi (Optional) Scala (Optional)
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Sr. Data Engineer ESTIMATED: $102,277 per year ? Genoa Employment
+Solutions Beaverton, Oregon Sr. Data Engineer ESTIMATED: $92,288 per year ? Genoa Employment Solutions Beaverton, Oregon
+Sr. Data Engineer ESTIMATED: $114,317 per year ? Genoa Employment Solutions Beaverton, Oregon Sr. Data Engineer
+ESTIMATED: $128,039 per year ? Genoa Employment Solutions Beaverton, Oregon Sr Data Engineer ESTIMATED: $82,529 per year
+? Moda Health Portland, Oregon Popular searches Data engineer Data engineer in Portland, OR Portland, OR Back to last
+search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you agree
+to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job IT Vision Group Portland, Oregon $141,188 per year - estimated ? NEW
+
+=== APPLY ===
+
+for this job Job DescriptionJob Description Title : Sr. Data Engineer Location: Oregon Duration: 12 Months+ Roles &
+
+=== RESPONSIBILITIES ===
+
+Perform data analysis according to business needs Translate functional business
+
+=== REQUIREMENTS ===
+
+into high-level and low-level technical designs Design and implement distributed data processing pipelines using Apache
+Spark, Apache Hive, Python, and other tools and languages prevalent in a modern analytics platform Create and schedule
+workflows using Apache Airflow or similar job orchestration tooling Build utilities, functions, and frameworks to better
+enable high-volume data processing Define and build data acquisitions and consumption strategies Build and incorporate
+automated unit tests, participate in integration testing efforts Work with teams to resolve operational & performance
+issues Work with architecture/engineering leads and other teams to ensure quality solutions are implemented, and
+engineering best practices are defined and followed. Tech Stack Apache Spark Apache Spark Streaming using Apache Kafka
+Apache Hive Apache Airflow Python AWS EMR and S3 Snowflake SQL Other Tools & Technologies :: PyCharm, Jenkin, Github.
+Apache Nifi (Optional) Scala (Optional)
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Sr. Data Engineer ESTIMATED: $102,277 per year ? Genoa Employment
+Solutions Beaverton, Oregon Sr. Data Engineer ESTIMATED: $92,288 per year ? Genoa Employment Solutions Beaverton, Oregon
+Sr. Data Engineer ESTIMATED: $114,317 per year ? Genoa Employment Solutions Beaverton, Oregon Sr. Data Engineer
+ESTIMATED: $128,039 per year ? Genoa Employment Solutions Beaverton, Oregon Sr Data Engineer ESTIMATED: $82,529 per year
+? Moda Health Portland, Oregon Popular searches Data engineer Data engineer in Portland, OR Portland, OR Back to last
+search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you agree
+to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job

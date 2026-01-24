@@ -1,0 +1,118 @@
+Source URL: https://multco.wd1.myworkdayjobs.com/multco_recall/job/portland-or/housing-data-analyst-senior_r-18618-2?utm_source=adzuna&utm_medium=adzuna
+Scraped at: 2025-10-25 15:58:27
+Content Length: 10003 characters
+================================================================================
+
+Skip to main content Housing Data Analyst Senior page is loaded Housing Data Analyst Senior
+
+=== APPLY ===
+
+Housing Data Analyst Senior
+
+=== APPLY ===
+
+locations Portland, OR time type Full time posted on Posted 3 Days Ago job requisition id R-18618 This is an internal
+job posting. Only former Multnomah County employees on an active recall list may
+
+=== APPLY ===
+
+for this opportunity through this site. Current employees: Please
+
+=== APPLY ===
+
+through the employee portal to be considered for this opportunity. Pay Range: $41.51 - $51.03 Hourly Department:
+Department of County Human Services (DCHS) Job Type: Regular Represented Exemption Status: United States of America
+(Non-Exempt) Closing Date (Open Until Filled if No Date Specified): November 05, 2025 The Opportunity: At Multnomah
+County, we believe that data driven insights can lead to impactful solutions. We are seeking a data professional that
+can provide innovative solutions to help improve housing outcomes for youth & families. Can you leverage your analytical
+skills to transform complex housing data into actionable insights that drive decisions and strategies? The Youth &
+Family Services (YFS) Division breaks down barriers to help fight poverty and increase academic success . Our services
+are provided through homes, schools, nonprofits and communities. We connect people and find solutions so children
+develop, families thrive and people are safe from domestic and sexual violence. We are seeking to fill one (1) Full Time
+Data Analyst Senior position. This position is scheduled as routine telework, 40 hours/week, Monday - Friday, 8:00 AM -
+5:00 PM with 1 hour lunch. All employees must reside in Oregon or Washington; the county cannot support ongoing telework
+from other locations. The onsite work location for this position is the Youth and Family Services Division, 209 SW 4th
+Avenue, Portland OR 97204. The eligible list created from this recruitment may be used to fill future regular, limited
+duration, or temporary positions within the DCHS. About the Position: T he purpose of this position is to support data
+collection, data reporting and data analysis, in WellSky Community Services, for a variety of social service programs
+funded through the Youth & Family Services Division and the Homeless Services Department . This will include developing
+an overall understanding of these programs, their intended outcomes, and data collection
+
+=== REQUIREMENTS ===
+
+. This position will support and manage Youth & Family Services HMIS Database System, represent and participate in d
+epartment level meetings and projects, providing guidance, insight and directional expertise. The person in this
+position will perform complex technical and analytical work in the design and creation of queries and reports in order
+to extract data from the county's unique, non-enterprise, business data application systems. The person in this position
+is part of a team that supports these functions across an array of 50+ programs. Building effective working
+relationships with colleagues and community partners is an essential activity of this position. Job duties include but
+not limited to: A. Develop Data Analysis and Reporting Serve as liaison between program management and external
+organizations (State of Oregon, partner agencies) regarding data needs and to develop and maintain reports and data
+analysis processes to support service delivery and program management activities. Interpret reporting needs, program
+instructions and
+
+=== REQUIREMENTS ===
+
+and provide guidance for the development of performance measures and methods of collecting information with program and
+evaluation staff so that the correct data for reporting is collected. Manage and configure custom features, settings and
+functions of the Wellsky Community Services database and perform System Administration 2 duties with unrestricted system
+access (if needed). Manage YFS user access as Varonis Group Administrator for all the YFS data team projects in the
+DataMart. Participate in Department Wide projects across divisions as representative of the YFS division. (e.g. DCHS
+Housing Dashboard, Program Offer Dashboard). Design and build complex reports mining data from multiple internal and
+external data systems and analyze program data to meet program needs. Design and develop interactive dashboards that
+translate complex information into accessible Tableau data visualizations for program staff use and County leadership
+presentations. Use SQL to extract and manipulate data from the County DataMart. Build an understanding of the Wellsky
+Community Services data collection system, including the user, administrative, and reporting interfaces and functions.
+Build an understanding of assigned social service programs in the areas of data collection, data reporting and analysis
+for purposes of understanding the program, the participants and service impact. Develop ad hoc, data quality and
+standard reports; Utilize reporting and data software tools, such as SAP Business Objects, Google Suite, Access and
+Excel, to conduct data queries, analysis and reporting; analyze and identify data elements required to meet specific
+report
+
+=== REQUIREMENTS ===
+
+; compile and organize data into user-friendly reports for use by managers, program specialists, and service delivery
+staff. Prepare, present reports lead discussion around meaning, analysis and uses for data reports in context of
+program(s). --Compile information and submit funder required reports accurately and on time, as necessary. B. Data
+Quality Lead quality improvement processes across YFS (Housing Stability Team, Emergency Rental Assistance) and
+recommend solutions to accomplish program goals Build complex queries and calculations to mine, clean and compile data
+to prepare it for analysis. Leads in efforts to promote data quality and integrity for assigned portfolios and all
+programs in general. This includes developing workflows, end user handbooks, and other data tools and documentation that
+promote data integrity. Work with Data Technician staff to streamline and focus training for accurate and complete data
+entry and reporting. Develop deep understanding of assigned program areas, in particular as the program development and
+design relates to data collection and reporting. Conduct training sessions with coworkers and end users, as necessary.
+--Troubleshoot and work to resolve data, reporting, and system inconsistencies. Participate in team-wide efforts around
+data accuracy and completeness; meet with agency staff and managers to communicate issues and problem solve solutions.
+C. Coordination and Communication Work as liaison between the system users and IT to translate information needs into
+work requests for IT. Collaborate with IT in the development and implementation of ETL specifications and represent the
+YFS data team in the DCHS Reporting and Application Technical Group. Design, develop and maintain internal and external
+complex data tracking systems. Advocate to obtain needed data and reports from external sources in support of the yearly
+budget (Program Offer) data collection, documentation and recommendations and assist program managers with budget
+forecasting. Develop documentation for internal and external users (design intake forms, program instructions and
+training materials). Design infographics and flyers (e.g. YSHP and ILN) to illustrate program goals, outcomes and
+success stories to a variety of stakeholders. Establish effective working relationships with internal and external
+colleagues; participate in system planning and coordination efforts as appropriate and relevant to the work portfolio.
+--Represent the YFS Data Team, Wellsky Community Services and the Division in related activities. --Participate as an
+engaged member of the Data Management Team. Participate in Department and Division-wide activities as appropriate. D.
+Training and Technical Assistance Provide training and ongoing technical, statistical and analytical support for the
+members of the data team, leadership and a variety of internal stakeholders. Provide technical expertise to outside
+agencies. Respond to questions regarding WellSky access and process by responding to WellSky support email, as needed.
+Use established tools and documents to support and conduct training of end users and other stakeholders, as needed. The
+successful candidate will demonstrate: Ability to promote a culture of respect, inclusiveness, and appreciation of
+diverse perspectives, backgrounds, and values Ability to establish and maintain culturally effective, trusted
+relationships with individuals from various groups and backgrounds including team members, leadership, cross
+jurisdictional stakeholders, and community partners Ability to successfully complete duties and assignments that are
+complex, difficult and varied knowledge of cultures, customs and social experiences of communities experiencing
+marginalization and barriers to opportunity Knowledge of trauma-informed practices that actively do not re-traumatized
+individuals and communities Comfort with change Diversity and Inclusion: At Multnomah County, equity is at the core of
+what we do. We don't just accept difference; we value it and support it to create a culture of dignity and respect for
+our employees. We are proud to be an Equal Opportunity Employer. TO QUALIFY: We will consider any combination of
+relevant work experience, volunteering, education, and transferable skills as qualifying unless an item or section is
+labeled required. Please be clear and specific about how your background is relevant. For details about how we typically
+screen applications, review our overview of the selection process page . Minimum
+
+=== QUALIFICATIONS ===
+
+/Transferable Skills*: ⦁ Equivalent to a bachelor's degree AND ⦁ Three (3) to six (6) years of experience that
+demonstrates the ability to perform the duties of the position. ⦁ Must pass a criminal background check (this step
+occurs after a job offer) *Transferable skills: Your transferable skills are any skills you h...

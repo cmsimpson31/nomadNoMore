@@ -1,0 +1,165 @@
+Source URL: https://www.adzuna.com/details/5464543798?utm_medium=api&utm_source=06b80e21
+Scraped at: 2025-10-25 14:44:26
+Content Length: 10003 characters
+================================================================================
+
+Senior Engineer - DevOps ❮ back to last search Maximus Portland Oregon 97086 $108,319 per year - estimated ? Permanent
+Full time NEW REMOTE
+
+=== APPLY ===
+
+for this
+
+=== JOB DESCRIPTION ===
+
+&
+
+=== REQUIREMENTS ===
+
+We are currently seeking qualified and motivated professionals interested in joining our team in support of an upcoming
+federal contract (pending award). This position will play a key role in delivering high-quality services to our
+government client and will be contingent upon contract award. As part of this project, you will support a federally
+funded initiative that provides essential medical readiness services-such as exams, screenings, dental care and
+preventive care-to individuals in remote or underserved areas. Services are delivered through a network of providers and
+mobile teams, with remote coordination and scheduling. The program ensures consistent access to care across dispersed
+populations and contributes to broader public service goals. Essential Duties and
+
+=== RESPONSIBILITIES ===
+
+: - Develop and implement the configuration management system which supports the enterprise software development life
+cycle (SDLC.) - Manage source code within the version control system (i.e. branching, sync, merge), compile, assemble,
+and package software from source code. - Participate in defining and providing guidance on standards/best practices. -
+Develop automation scripts for build, deployment, and versioning activities. - Research and resolve technical problems
+associated with version control and continuous integration systems. - May provide guidance, coaching, and training to
+other employees within job area. Project-Specific Duties and
+
+=== RESPONSIBILITIES ===
+
+: Salesforce Development & Customization o Design and implement custom Salesforce solutions using Apex, Visualforce,
+Lightning Components, and Flows. o Manage Salesforce integrations with external systems via APIs, middleware, and DXHub.
+DXHub Integration o Develop and maintain secure data exchange pipelines between Salesforce and DHA systems using DXHub.
+o Ensure compliance with DHA data standards and security protocols. System Architecture & Design o Collaborate with
+architects and stakeholders to define technical
+
+=== REQUIREMENTS ===
+
+and system architecture. o Lead the development of scalable microservices and RESTful APIs for system interoperability.
+Security & Compliance o Implement secure coding practices and ensure solutions meet DoD cybersecurity and HIPAA
+
+=== REQUIREMENTS ===
+
+. o Support ATO (Authority to Operate) documentation and technical reviews. Team Leadership & Mentorship o Provide
+technical guidance to junior developers and participate in code reviews. o Contribute to agile ceremonies and sprint
+planning. Minimum
+
+=== REQUIREMENTS ===
+
+- Bachelor's degree in relevant field of study and 5+ years of relevant professional experience required, or equivalent
+combination of education and experience. Project-Specific Minimum
+
+=== REQUIREMENTS ===
+
+: • Bachelor's degree in Computer Science, Engineering, or related field (Master's preferred). • 7+ years of software
+development experience, with 3+ years in Salesforce development. • Strong experience with DXHub, Salesforce APIs, and
+integration with federal health systems. • Proficiency in Apex, JavaScript, REST APIs, and middleware platforms (e.g.,
+MuleSoft, Boomi). • Familiarity with DHA systems, FHIR, HL7, and DoD health data standards. • Active Security Clearance
+or ability to obtain one. • Excellent problem-solving, communication, and documentation skills. EEO Statement Maximus is
+an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, age,
+national origin, disability, veteran status, genetic information and other legally protected characteristics. Pay
+Transparency Maximus compensation is based on various factors including but not limited to job location, a candidate's
+education, training, experience, expected quality and quantity of work, required travel (if any), external market and
+internal value analysis including seniority and merit systems, as well as internal pay alignment. Annual salary is just
+one component of Maximus's total compensation package. Other rewards may include short- and long-term incentives as well
+as program-specific awards. Additionally, Maximus provides a variety of
+
+=== BENEFITS ===
+
+to employees, including health insurance coverage, life and disability insurance, a retirement savings plan, paid
+holidays and paid time off. Compensation ranges may differ based on contract value but will be commensurate with job
+duties and relevant work experience. An applicant's salary history will not be used in determining compensation. Maximus
+will comply with regulatory minimum wage rates and exempt salary thresholds in all instances. Accommodations Maximus
+provides reasonable accommodations to individuals requiring assistance during any phase of the employment process due to
+a disability, medical condition, or physical or mental impairment. If you require assistance at any stage of the
+employment process-including accessing job postings, completing assessments, or participating in interviews,-please
+
+=== CONTACT ===
+
+People Operations at applicantaccommodations@maximus.com . Minimum Salary $ 134,300.00 Maximum Salary $ 174,300.00
+
+=== APPLY ===
+
+for this job Stats for this job Salary comparison: This job National average IT Jobs average Oregon average Salaries The
+number of jobs in each salary range for all: Receive similar jobs by email By creating an alert, you agree to our T&Cs
+and Privacy Notice , and Cookie Use. Similar jobs Senior CPU Design Verification DevOps Engineer ESTIMATED: $167,626 per
+year ? Google Portland, Oregon, 97240 Linux DevOps Engineer ESTIMATED: $67,946 per year ? Smarsh Portland, Oregon Senior
+Principal Engineer, Reliability Engineering ESTIMATED: $217,956 per year ? NIKE, Inc. Beaverton, Oregon, 97078 Senior
+Cloud Engineer ESTIMATED: $160,238 per year ? Fisher Careers Camas, Washington Senior Software Engineer ESTIMATED:
+$167,581 per year ? Eclypsium Portland, Oregon, 97204 Popular searches Devops engineer Happy Valley, OR Back to last
+search ❮ back to last search Receive similar jobs by email No thanks, take me to the job By creating an alert, you agree
+to our T&Cs and Privacy Notice , and Cookie Use.
+
+=== APPLY ===
+
+for this job Maximus Portland Oregon 97086 $108,319 per year - estimated ? Permanent Full time NEW REMOTE
+
+=== APPLY ===
+
+for this
+
+=== JOB DESCRIPTION ===
+
+&
+
+=== REQUIREMENTS ===
+
+We are currently seeking qualified and motivated professionals interested in joining our team in support of an upcoming
+federal contract (pending award). This position will play a key role in delivering high-quality services to our
+government client and will be contingent upon contract award. As part of this project, you will support a federally
+funded initiative that provides essential medical readiness services-such as exams, screenings, dental care and
+preventive care-to individuals in remote or underserved areas. Services are delivered through a network of providers and
+mobile teams, with remote coordination and scheduling. The program ensures consistent access to care across dispersed
+populations and contributes to broader public service goals. Essential Duties and
+
+=== RESPONSIBILITIES ===
+
+: - Develop and implement the configuration management system which supports the enterprise software development life
+cycle (SDLC.) - Manage source code within the version control system (i.e. branching, sync, merge), compile, assemble,
+and package software from source code. - Participate in defining and providing guidance on standards/best practices. -
+Develop automation scripts for build, deployment, and versioning activities. - Research and resolve technical problems
+associated with version control and continuous integration systems. - May provide guidance, coaching, and training to
+other employees within job area. Project-Specific Duties and
+
+=== RESPONSIBILITIES ===
+
+: Salesforce Development & Customization o Design and implement custom Salesforce solutions using Apex, Visualforce,
+Lightning Components, and Flows. o Manage Salesforce integrations with external systems via APIs, middleware, and DXHub.
+DXHub Integration o Develop and maintain secure data exchange pipelines between Salesforce and DHA systems using DXHub.
+o Ensure compliance with DHA data standards and security protocols. System Architecture & Design o Collaborate with
+architects and stakeholders to define technical
+
+=== REQUIREMENTS ===
+
+and system architecture. o Lead the development of scalable microservices and RESTful APIs for system interoperability.
+Security & Compliance o Implement secure coding practices and ensure solutions meet DoD cybersecurity and HIPAA
+
+=== REQUIREMENTS ===
+
+. o Support ATO (Authority to Operate) documentation and technical reviews. Team Leadership & Mentorship o Provide
+technical guidance to junior developers and participate in code reviews. o Contribute to agile ceremonies and sprint
+planning. Minimum
+
+=== REQUIREMENTS ===
+
+- Bachelor's degree in relevant field of study and 5+ years of relevant professional experience required, or equivalent
+combination of education and experience. Project-Specific Minimum
+
+=== REQUIREMENTS ===
+
+: • Bachelor's degree in Computer Science, Engineering, or related field (Master's preferred). • 7+ years of software
+development experience, with 3+ years in Salesforce development. • Strong experience with DXHub, Salesforce APIs, and
+integration with federal health systems. • Proficiency in Apex, JavaScript, REST APIs, and middleware platforms (e.g.,
+MuleSoft, Boomi). • Familiarity with DHA systems, FHIR, HL7, and DoD health data standards. • Active Security Clearance
+or ability to obtain one. • Excellent problem-solving, communication, and documentation skills. EEO Statement Maximus is
+an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, age,
+national origin, disability, veteran status, genetic information and other legally protected characteristics. Pay
+Transparency Maximus compensation is based on various factors including but not l...

@@ -1,0 +1,1332 @@
+{
+    "models": {
+      "Adzuna::API::Response::JobSearchResults": {
+        "required": [
+          "results"
+        ],
+        "id": "Adzuna::API::Response::JobSearchResults",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::JobSearchResults for fuller details",
+        "properties": {
+          "results": {
+            "type": "array",
+            "description": "Results of the job search in the order requested.",
+            "items": {
+              "$ref": "Adzuna::API::Response::Job"
+            }
+          }
+        }
+      },
+      "Adzuna::API::Response::JobGeoData": {
+        "required": [],
+        "id": "Adzuna::API::Response::JobGeoData",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::JobGeoData for fuller details",
+        "properties": {
+          "locations": {
+            "type": "array",
+            "description": "The number of live job ads in any given location, followed by a list of sub-locations and the number of live jobs in each of them, ordered from most jobs to least. Locations with 0 jobs are not returned.",
+            "items": {
+              "$ref": "Adzuna::API::Response::LocationJobs"
+            }
+          }
+        }
+      },
+      "Adzuna::API::Response::Ad": {
+        "required": [
+          "id",
+          "description",
+          "created",
+          "title"
+        ],
+        "id": "Adzuna::API::Response::Ad",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Ad for fuller details",
+        "properties": {
+          "longitude": {
+            "type": "number",
+            "description": "The longitude of the workspace in degrees"
+          },
+          "location": {
+            "type": "Adzuna::API::Response::Location",
+            "description": "The nearest locality to the advertisement."
+          },
+          "description": {
+            "type": "string",
+            "description": "The details of the advertisement, truncated to 500 characters."
+          },
+          "created": {
+            "type": "string",
+            "description": "The date the advertisement was placed, as an ISO 8601 date time string."
+          },
+          "latitude": {
+            "type": "number",
+            "description": "The latitude of the workspace in degrees."
+          },
+          "redirect_url": {
+            "type": "string",
+            "description": "A URL which will redirect to the advertisement as displayed on the advertiser's site.  Using this URL send a user to the advertiser's site is necessary to be compliant with Adzuna's terms and conditions."
+          },
+          "title": {
+            "type": "string",
+            "description": "A summary of the advertisement."
+          },
+          "category": {
+            "type": "Adzuna::API::Response::Category",
+            "description": "The category of the advertisement."
+          },
+          "id": {
+            "type": "string",
+            "description": "A string uniquely identifying this advertisement."
+          }
+        }
+      },
+      "Adzuna::API::Response::Version": {
+        "required": [
+          "api_version",
+          "software_version"
+        ],
+        "id": "Adzuna::API::Response::Version",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Version for fuller details",
+        "properties": {
+          "api_version": {
+            "type": "number",
+            "description": "The major version of the API."
+          },
+          "software_version": {
+            "type": "string",
+            "description": "The version of the software providing the API."
+          }
+        }
+      },
+      "Adzuna::API::Response::SalaryHistogram": {
+        "required": [],
+        "id": "Adzuna::API::Response::SalaryHistogram",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::SalaryHistogram for fuller details",
+        "properties": {
+          "histogram": {
+            "description": "The distribution of jobs by salary. Returns an array of salaries and the number of live jobs pay as much or more than each salary."
+          }
+        }
+      },
+      "Adzuna::API::Response::Location": {
+        "required": [],
+        "id": "Adzuna::API::Response::Location",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Location for fuller details",
+        "properties": {
+          "area": {
+            "type": "array",
+            "description": "A description of the location, as an array of strings, each refining the location more than the previous.",
+            "items": {
+              "$ref": "string"
+            }
+          },
+          "display_name": {
+            "type": "string",
+            "description": "A human readable name for the location."
+          }
+        }
+      },
+      "Adzuna::API::Response::Source": {
+        "required": [],
+        "id": "Adzuna::API::Response::Source",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Source for fuller details",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The name of the advertiser."
+          },
+          "logo_url": {
+            "type": "string",
+            "description": "A URL linking to the advertiser's logo."
+          }
+        }
+      },
+      "Adzuna::API::Response::Agent": {
+        "required": [],
+        "id": "Adzuna::API::Response::Agent",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Agent for fuller details",
+        "properties": {
+          "display_name": {
+            "type": "string",
+            "description": "The name of the agent, supplied by the advertiser."
+          }
+        }
+      },
+      "Adzuna::API::Response::Category": {
+        "required": [
+          "tag",
+          "label"
+        ],
+        "id": "Adzuna::API::Response::Category",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Category for fuller details",
+        "properties": {
+          "tag": {
+            "type": "string",
+            "description": "The string which should be passed to search endpoint using the \"category\" query parameter."
+          },
+          "label": {
+            "type": "string",
+            "description": "A text string describing the category, suitable for display."
+          }
+        }
+      },
+      "Adzuna::API::Response::SearchResults": {
+        "required": [],
+        "id": "Adzuna::API::Response::SearchResults",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::SearchResults for fuller details",
+        "properties": {
+  
+        }
+      },
+      "Adzuna::API::Response::Company": {
+        "required": [],
+        "id": "Adzuna::API::Response::Company",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Company for fuller details",
+        "properties": {
+          "count": {
+            "type": "integer",
+            "description": "The total number of job advertisements posted by this company.  Only provided for statistics queries."
+          },
+          "canonical_name": {
+            "type": "string",
+            "description": "A normalised string of the company name."
+          },
+          "average_salary": {
+            "type": "number",
+            "description": "The average salary in job advertisements posted by this company.  Only provided for statistics queries."
+          },
+          "display_name": {
+            "type": "string",
+            "description": "The name of the company, in the form provided by the advertiser."
+          }
+        }
+      },
+      "Adzuna::API::Response::LocationJobs": {
+        "required": [],
+        "id": "Adzuna::API::Response::LocationJobs",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::LocationJobs for fuller details",
+        "properties": {
+          "count": {
+            "type": "integer",
+            "description": "The number of jobs advertised at this location."
+          },
+          "location": {
+            "type": "Adzuna::API::Response::Location",
+            "description": "The location being described."
+          }
+        }
+      },
+      "Adzuna::API::Response::Exception": {
+        "required": [
+          "exception"
+        ],
+        "id": "Adzuna::API::Response::Exception",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Exception for fuller details",
+        "properties": {
+          "exception": {
+            "type": "string",
+            "description": "A string representing the class of exception."
+          },
+          "doc": {
+            "type": "string",
+            "description": "A URL linking to the relevant documentation."
+          },
+          "display": {
+            "type": "string",
+            "description": "A human readable friendly error message for display."
+          }
+        }
+      },
+      "Adzuna::API::Response::Job": {
+        "required": [
+          "id",
+          "description",
+          "created",
+          "title"
+        ],
+        "id": "Adzuna::API::Response::Job",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Job for fuller details",
+        "properties": {
+          "salary_min": {
+            "type": "number",
+            "description": "The bottom end of the pay scale for this job, given in the local currency."
+          },
+          "longitude": {
+            "type": "number",
+            "description": "The longitude of the workspace in degrees"
+          },
+          "location": {
+            "type": "Adzuna::API::Response::Location",
+            "description": "The nearest locality to the advertisement."
+          },
+          "salary_is_predicted": {
+            "type": "boolean",
+            "description": "True if the salary was predicted by our Jobsworth tool."
+          },
+          "description": {
+            "type": "string",
+            "description": "The details of the advertisement, truncated to 500 characters."
+          },
+          "created": {
+            "type": "string",
+            "description": "The date the advertisement was placed, as an ISO 8601 date time string."
+          },
+          "latitude": {
+            "type": "number",
+            "description": "The latitude of the workspace in degrees."
+          },
+          "contract_time": {
+            "description": "Either \"full_time\" or \"part_time\" to indicate the hours of the job."
+          },
+          "redirect_url": {
+            "type": "string",
+            "description": "A URL which will redirect to the advertisement as displayed on the advertiser's site.  Using this URL send a user to the advertiser's site is necessary to be compliant with Adzuna's terms and conditions."
+          },
+          "id": {
+            "type": "string",
+            "description": "A string uniquely identifying this advertisement."
+          },
+          "category": {
+            "type": "Adzuna::API::Response::Category",
+            "description": "The category of the advertisement."
+          },
+          "title": {
+            "type": "string",
+            "description": "A summary of the advertisement."
+          },
+          "contract_type": {
+            "description": "Either \"permanent\" or \"contract\" to indicate whether the job is permanent or just a short-term contract."
+          },
+          "company": {
+            "type": "Adzuna::API::Response::Company",
+            "description": "The company behind the advertisement."
+          },
+          "salary_max": {
+            "type": "number",
+            "description": "The top end of the pay scale for this job, given in the local currency."
+          }
+        }
+      },
+      "Adzuna::API::Response::TopCompanies": {
+        "required": [],
+        "id": "Adzuna::API::Response::TopCompanies",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::TopCompanies for fuller details",
+        "properties": {
+          "leaderboard": {
+            "type": "array",
+            "description": "A list of companies, ordered by the number of jobs they are advertising. Only companies in Adzunaâs index will show up in these results. To suggest an addition to this index please email: info [at] adzuna [dot] com",
+            "items": {
+              "$ref": "Adzuna::API::Response::Company"
+            }
+          }
+        }
+      },
+      "Adzuna::API::Response::Categories": {
+        "required": [
+          "results"
+        ],
+        "id": "Adzuna::API::Response::Categories",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::Categories for fuller details",
+        "properties": {
+          "results": {
+            "type": "array",
+            "description": "An array of all the categories discovered as Adzuna::API::Response::Category objects.",
+            "items": {
+              "$ref": "Adzuna::API::Response::Category"
+            }
+          }
+        }
+      },
+      "Adzuna::API::Response::HistoricalSalary": {
+        "required": [],
+        "id": "Adzuna::API::Response::HistoricalSalary",
+        "description": "See https://api.adzuna.com/v1/doc/Adzuna::API::Response::HistoricalSalary for fuller details",
+        "properties": {
+          "month": {
+            "description": "A series of average salary values, by month, for all jobs with a given category, title and/or location. This is only available for locations with significant numbers (20 or more) of jobs. Dates are formatted as ISO 8601 month/year. Salaries are given in local currency."
+          }
+        }
+      }
+    },
+    "apiVersion": "1",
+    "swaggerVersion": "1.2",
+    "apis": [
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "path",
+                "name": "country",
+                "enum": [
+                  "gb",
+                  "us",
+                  "at",
+                  "au",
+                  "be",
+                  "br",
+                  "ca",
+                  "ch",
+                  "de",
+                  "es",
+                  "fr",
+                  "in",
+                  "it",
+                  "mx",
+                  "nl",
+                  "nz",
+                  "pl",
+                  "sg",
+                  "za"
+                ],
+                "dataType": "string",
+                "description": "ISO 8601 country code of the country of interest"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              },
+              {
+                "minimum": 1,
+                "format": "int64",
+                "required": true,
+                "paramType": "path",
+                "name": "page",
+                "dataType": "integer",
+                "description": "Page number"
+              },
+              {
+                "minimum": 1,
+                "format": "int64",
+                "paramType": "query",
+                "name": "results_per_page",
+                "dataType": "integer",
+                "description": "The number of results to include on a page of search results."
+              },
+              {
+                "paramType": "query",
+                "name": "what",
+                "dataType": "string",
+                "description": "The keywords to search for.  Multiple terms may be space separated."
+              },
+              {
+                "paramType": "query",
+                "name": "what_and",
+                "dataType": "string",
+                "description": "The keywords to search for, all keywords must be found."
+              },
+              {
+                "paramType": "query",
+                "name": "what_phrase",
+                "dataType": "string",
+                "description": "An entire phrase which must be found in the description or title."
+              },
+              {
+                "paramType": "query",
+                "name": "what_or",
+                "dataType": "string",
+                "description": "The keywords to search for, any keywords may be found.  Multiple terms may be space separated."
+              },
+              {
+                "paramType": "query",
+                "name": "what_exclude",
+                "dataType": "string",
+                "description": "Keywords to exclude from the search.  Multiple terms may be space separated."
+              },
+              {
+                "paramType": "query",
+                "name": "title_only",
+                "dataType": "string",
+                "description": "Keywords to find, but only in the title.  Multiple terms may be space separated."
+              },
+              {
+                "paramType": "query",
+                "name": "where",
+                "dataType": "string",
+                "description": "The geographic centre of the search. Place names, postal codes, etc. may be used."
+              },
+              {
+                "paramType": "query",
+                "name": "distance",
+                "dataType": "integer",
+                "description": "The distance in kilometres from the centre of the place described by the 'where' parameter. Defaults to 5km."
+              },
+              {
+                "paramType": "query",
+                "name": "location0",
+                "dataType": "string",
+                "description": "The location fields may be used to describe a location, in a similar form to that returned in a Adzuna::API::Response::Location object.  For example, \"location0=UK&location1=South East England&location2=Surrey\" will performn a search over the county of Surrey."
+              },
+              {
+                "paramType": "query",
+                "name": "location1",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location2",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location3",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location4",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location5",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location6",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location7",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "max_days_old",
+                "dataType": "integer",
+                "description": "The age of the oldest advertisment in days that will be returned."
+              },
+              {
+                "paramType": "query",
+                "name": "category",
+                "dataType": "string",
+                "description": "The category tag, as returned by the \"category\" endpoint."
+              },
+              {
+                "paramType": "query",
+                "name": "sort_dir",
+                "enum": [
+                  "up",
+                  "down"
+                ],
+                "dataType": "string",
+                "description": "The direction to order the search results."
+              },
+              {
+                "paramType": "query",
+                "name": "sort_by",
+                "enum": [
+                  "default",
+                  "hybrid",
+                  "date",
+                  "salary",
+                  "relevance"
+                ],
+                "dataType": "string",
+                "description": "The ordering of the search results."
+              },
+              {
+                "paramType": "query",
+                "name": "salary_min",
+                "dataType": "integer",
+                "description": "The minimum salary we wish to get results for."
+              },
+              {
+                "paramType": "query",
+                "name": "salary_max",
+                "dataType": "integer",
+                "description": "The maximum salary we wish to get results for."
+              },
+              {
+                "paramType": "query",
+                "name": "salary_include_unknown",
+                "enum": [
+                  "1"
+                ],
+                "dataType": "string",
+                "description": "If set it \"1\", jobs without a known salary are returned."
+              },
+              {
+                "paramType": "query",
+                "name": "full_time",
+                "enum": [
+                  "1"
+                ],
+                "dataType": "string",
+                "description": "If set to \"1\", only full time jobs will be returned."
+              },
+              {
+                "paramType": "query",
+                "name": "part_time",
+                "enum": [
+                  "1"
+                ],
+                "dataType": "string",
+                "description": "If set to \"1\", only part time jobs will be returned."
+              },
+              {
+                "paramType": "query",
+                "name": "contract",
+                "enum": [
+                  "1"
+                ],
+                "dataType": "string",
+                "description": "If set to \"1\", only contract jobs will be returned."
+              },
+              {
+                "paramType": "query",
+                "name": "permanent",
+                "enum": [
+                  "1"
+                ],
+                "dataType": "string",
+                "description": "If set to \"1\", only permanent jobs will be returned."
+              },
+              {
+                "paramType": "query",
+                "name": "company",
+                "dataType": "string",
+                "description": "The canonical company name. This may be returned in a Adzuna::API::Response::Company object when a job is returned. A full list of allowed terms in not available through the\nAPI."
+              }
+            ],
+            "name": "search",
+            "description": "Search the Adzuna job database",
+            "nickname": "search",
+            "summary": "Search the Adzuna job database",
+            "method": "GET"
+          }
+        ],
+        "path": "jobs/{country}/search/{page}",
+        "description": "Job advertisement search API"
+      },
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "path",
+                "name": "country",
+                "enum": [
+                  "gb",
+                  "us",
+                  "at",
+                  "au",
+                  "be",
+                  "br",
+                  "ca",
+                  "ch",
+                  "de",
+                  "es",
+                  "fr",
+                  "in",
+                  "it",
+                  "mx",
+                  "nl",
+                  "nz",
+                  "pl",
+                  "sg",
+                  "za"
+                ],
+                "dataType": "string",
+                "description": "ISO 8601 country code of the country of interest"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              }
+            ],
+            "nickname": "categories",
+            "summary": "List available categories",
+            "method": "GET",
+            "type": "Adzuna::API::Response::Categories",
+            "responseMessages": [
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 400,
+                "message": "Incorrect parameters"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 410,
+                "message": "Authorisation failed"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 404,
+                "message": "Resource could not be found"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 500,
+                "message": "Internal server error"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Categories",
+                "code": 200,
+                "message": "Category list"
+              }
+            ]
+          }
+        ],
+        "path": "jobs/{country}/categories",
+        "description": "List available categories"
+      },
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "path",
+                "name": "country",
+                "enum": [
+                  "gb",
+                  "us",
+                  "at",
+                  "au",
+                  "be",
+                  "br",
+                  "ca",
+                  "ch",
+                  "de",
+                  "es",
+                  "fr",
+                  "in",
+                  "it",
+                  "mx",
+                  "nl",
+                  "nz",
+                  "pl",
+                  "sg",
+                  "za"
+                ],
+                "dataType": "string",
+                "description": "ISO 8601 country code of the country of interest"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              },
+              {
+                "paramType": "query",
+                "name": "what",
+                "dataType": "string",
+                "description": "The keywords to search for.  Multiple terms may be space separated."
+              },
+              {
+                "paramType": "query",
+                "name": "location0",
+                "dataType": "string",
+                "description": "The locationN fields may be used to describe a location, in a similar form to that returned in a Adzuna::API::Response::Location object.  For example, \"location0=UK&location1=South East England&location2=Surrey\" will performn a search over the county of Surrey."
+              },
+              {
+                "paramType": "query",
+                "name": "location1",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location2",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location3",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location4",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location5",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location6",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location7",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "category",
+                "dataType": "string",
+                "description": "The category tag, as returned by the \"category\" endpoint."
+              }
+            ],
+            "nickname": "histogram",
+            "summary": "Provide histogram data of salary data",
+            "method": "GET",
+            "type": "Adzuna::API::Response::SalaryHistogram",
+            "responseMessages": [
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 400,
+                "message": "Incorrect parameters"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 410,
+                "message": "Authorisation failed"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 404,
+                "message": "Resource could not be found"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 500,
+                "message": "Internal server error"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::SalaryHistogram",
+                "code": 200,
+                "message": "Histogram data"
+              }
+            ]
+          }
+        ],
+        "path": "jobs/{country}/histogram",
+        "description": "Provide histogram data of salary data"
+      },
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "path",
+                "name": "country",
+                "enum": [
+                  "gb",
+                  "us",
+                  "at",
+                  "au",
+                  "be",
+                  "br",
+                  "ca",
+                  "ch",
+                  "de",
+                  "es",
+                  "fr",
+                  "in",
+                  "it",
+                  "mx",
+                  "nl",
+                  "nz",
+                  "pl",
+                  "sg",
+                  "za"
+                ],
+                "dataType": "string",
+                "description": "ISO 8601 country code of the country of interest"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              },
+              {
+                "paramType": "query",
+                "name": "what",
+                "dataType": "string",
+                "description": "The keywords to search for.  Multiple terms may be space separated."
+              },
+              {
+                "paramType": "query",
+                "name": "location0",
+                "dataType": "string",
+                "description": "The locationN fields may be used to describe a location, in a similar form to that returned in a Adzuna::API::Response::Location object.  For example, \"location0=UK&location1=South East England&location2=Surrey\" will performn a search over the county of Surrey."
+              },
+              {
+                "paramType": "query",
+                "name": "location1",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location2",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location3",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location4",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location5",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location6",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location7",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "category",
+                "dataType": "string",
+                "description": "The category tag, as returned by the \"category\" endpoint."
+              }
+            ],
+            "nickname": "histogram",
+            "summary": "List the top employers for the search terms supplied",
+            "method": "GET",
+            "type": "Adzuna::API::Response::TopCompanies",
+            "responseMessages": [
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 400,
+                "message": "Incorrect parameters"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 410,
+                "message": "Authorisation failed"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 404,
+                "message": "Resource could not be found"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 500,
+                "message": "Internal server error"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::TopCompanies",
+                "code": 200,
+                "message": "Top company data"
+              }
+            ]
+          }
+        ],
+        "path": "jobs/{country}/top_companies",
+        "description": "List the top employers for the search terms supplied"
+      },
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "path",
+                "name": "country",
+                "enum": [
+                  "gb",
+                  "us",
+                  "at",
+                  "au",
+                  "be",
+                  "br",
+                  "ca",
+                  "ch",
+                  "de",
+                  "es",
+                  "fr",
+                  "in",
+                  "it",
+                  "mx",
+                  "nl",
+                  "nz",
+                  "pl",
+                  "sg",
+                  "za"
+                ],
+                "dataType": "string",
+                "description": "ISO 8601 country code of the country of interest"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              },
+              {
+                "paramType": "query",
+                "name": "location0",
+                "dataType": "string",
+                "description": "The locationN fields may be used to describe a location, in a similar form to that returned in a Adzuna::API::Response::Location object.  For example, \"location0=UK&location1=South East England&location2=Surrey\" will performn a search over the county of Surrey."
+              },
+              {
+                "paramType": "query",
+                "name": "location1",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location2",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location3",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location4",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location5",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location6",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location7",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "category",
+                "dataType": "string",
+                "description": "The category tag, as returned by the \"category\" endpoint."
+              }
+            ],
+            "nickname": "geodata",
+            "summary": "Provides salary data for locations inside an area",
+            "method": "GET",
+            "type": "Adzuna::API::Response::JobGeoData",
+            "responseMessages": [
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 400,
+                "message": "Incorrect parameters"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 410,
+                "message": "Authorisation failed"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 404,
+                "message": "Resource could not be found"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 500,
+                "message": "Internal server error"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::JobGeoData",
+                "code": 200,
+                "message": "Regional salary data"
+              }
+            ]
+          }
+        ],
+        "path": "jobs/{country}/geodata",
+        "description": "Provides salary data for locations inside an area"
+      },
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "path",
+                "name": "country",
+                "enum": [
+                  "gb",
+                  "us",
+                  "at",
+                  "au",
+                  "be",
+                  "br",
+                  "ca",
+                  "ch",
+                  "de",
+                  "es",
+                  "fr",
+                  "in",
+                  "it",
+                  "mx",
+                  "nl",
+                  "nz",
+                  "pl",
+                  "sg",
+                  "za"
+                ],
+                "dataType": "string",
+                "description": "ISO 8601 country code of the country of interest"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              },
+              {
+                "paramType": "query",
+                "name": "location0",
+                "dataType": "string",
+                "description": "The locationN fields may be used to describe a location, in a similar form to that returned in a Adzuna::API::Response::Location object.  For example, \"location0=UK&location1=South East England&location2=Surrey\" will performn a search over the county of Surrey."
+              },
+              {
+                "paramType": "query",
+                "name": "location1",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location2",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location3",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location4",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location5",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location6",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "location7",
+                "dataType": "string",
+                "description": "See location0"
+              },
+              {
+                "paramType": "query",
+                "name": "category",
+                "dataType": "string",
+                "description": "The category tag, as returned by the \"category\" endpoint."
+              },
+              {
+                "minimum": 1,
+                "maximum": 12,
+                "paramType": "query",
+                "name": "months",
+                "dataType": "long",
+                "description": "The number of months back for which to retrieve data."
+              }
+            ],
+            "nickname": "history",
+            "summary": "Provides historical average salary data",
+            "method": "GET",
+            "type": "Adzuna::API::Response::HistoricalSalary",
+            "responseMessages": [
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 400,
+                "message": "Incorrect parameters"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 410,
+                "message": "Authorisation failed"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 404,
+                "message": "Resource could not be found"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 500,
+                "message": "Internal server error"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::HistoricalSalary",
+                "code": 200,
+                "message": "Historical salary data"
+              }
+            ]
+          }
+        ],
+        "path": "jobs/{country}/history",
+        "description": "Provides historical average salary data"
+      },
+      {
+        "operations": [
+          {
+            "parameters": [
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_id",
+                "dataType": "string",
+                "description": "Application ID, supplied by Adzuna"
+              },
+              {
+                "required": true,
+                "paramType": "query",
+                "name": "app_key",
+                "dataType": "string",
+                "description": "Application key, supplied by Adzuna"
+              }
+            ],
+            "nickname": "version",
+            "summary": "Returns the current version of this API",
+            "method": "GET",
+            "type": "Adzuna::API::Response::Version",
+            "responseMessages": [
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 400,
+                "message": "Incorrect parameters"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 410,
+                "message": "Authorisation failed"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 404,
+                "message": "Resource could not be found"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Exception",
+                "code": 500,
+                "message": "Internal server error"
+              },
+              {
+                "responseModel": "Adzuna::API::Response::Version",
+                "code": 200,
+                "message": "Current API version"
+              }
+            ]
+          }
+        ],
+        "path": "version",
+        "description": "Returns the current version of this API"
+      }
+    ],
+    "basePath": "https://api.adzuna.com/v1/api/",
+    "schemes": [
+      "https"
+    ],
+    "__notifications": []
+  }
